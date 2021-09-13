@@ -4,4 +4,6 @@
 
 ## [Javascript](https://github.com/CS2613-FA2021/journal-entries-alliegriffinn/wiki/Javascript)
 
+## [Racket](https://github.com/CS2613-FA2021/journal-entries-alliegriffinn/wiki/Racket)
+
 
