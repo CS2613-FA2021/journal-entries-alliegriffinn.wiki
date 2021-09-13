@@ -1,5 +1,5 @@
 # Syntax & Semantics
-
+-white space matters
 
 # Data Structures and Libraries
 
