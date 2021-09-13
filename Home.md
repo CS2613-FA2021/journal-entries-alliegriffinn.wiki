@@ -1,1 +1,1 @@
-Welcome to Allie's Journal wiki!
+# Welcome to Allie's Journal wiki!
