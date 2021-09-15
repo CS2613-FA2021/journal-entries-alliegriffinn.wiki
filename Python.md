@@ -1,11 +1,24 @@
 # Syntax & Semantics
 -white space matters
+- : operators 
+-else if blocks 
+- in keyword 
+-break/continue in while loops
+-String formatting similar to C.. "{}".format()
+
 
 # Data Structures and Libraries
-
+-lists, removing, adding, declaring 
+-int vs. float 
+- ans = input("Prompt") option 
 
 
 # Supported Paradigms 
 [OO Programming](https://realpython.com/python3-object-oriented-programming/)
+-inheritance with classes ex. BigDog(Dog)
+-for each loops 
 
 # Under-the-hood
+-dynamically typed 
+-importing modules and classes .. import blank from blank 
+-be 'pyhtonic' if(true) vs if variable == true, if blank in sentence 
