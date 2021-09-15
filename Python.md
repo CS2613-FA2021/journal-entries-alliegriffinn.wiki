@@ -2,7 +2,7 @@
 -white space matters
 - : operators 
 -else if blocks 
-- in keyword 
+-in keyword 
 -break/continue in while loops
 -String formatting similar to C.. "{}".format()
 
@@ -14,7 +14,8 @@
 
 
 # Supported Paradigms 
-[OO Programming](https://realpython.com/python3-object-oriented-programming/)
+- [OO Programming](https://realpython.com/python3-object-oriented-programming/)
+
 -inheritance with classes ex. BigDog(Dog)
 -for each loops 
 
