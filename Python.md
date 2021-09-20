@@ -6,6 +6,7 @@
 -break/continue in while loops
 -String formatting similar to C.. "{}".format()
 -def functionName(input):
+-BE Careful not to use keywords there are lots in python (str, in)
 
 
 # Data Structures and Libraries
