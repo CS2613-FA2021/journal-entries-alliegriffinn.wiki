@@ -19,6 +19,7 @@
 
 -inheritance with classes ex. BigDog(Dog)
 -for each loops 
+-pytest https://realpython.com/pytest-python-testing/
 
 # Under-the-hood
 -dynamically typed 
