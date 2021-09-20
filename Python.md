@@ -12,6 +12,8 @@
 -int vs. float 
 -ans = input("Prompt") option 
 -dictionaries
+-https://www.geeksforgeeks.org/python-program-to-create-a-dictionary-from-a-string/ 
+-regular expressions
 
 
 # Supported Paradigms 
