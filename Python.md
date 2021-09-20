@@ -1,6 +1,6 @@
 # Syntax & Semantics
 -white space matters
-- : operators 
+-: operators 
 -else if blocks 
 -in keyword 
 -break/continue in while loops
@@ -10,7 +10,8 @@
 # Data Structures and Libraries
 -lists, removing, adding, declaring 
 -int vs. float 
-- ans = input("Prompt") option 
+-ans = input("Prompt") option 
+-dictionaries
 
 
 # Supported Paradigms 
