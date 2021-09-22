@@ -17,6 +17,7 @@
 -https://www.geeksforgeeks.org/python-program-to-create-a-dictionary-from-a-string/ 
 -regular expressions
 -pip install (pip is a library) also how you install other libraries
+-library pytest
 
 
 # Supported Paradigms 
