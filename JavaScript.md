@@ -3,5 +3,5 @@
 # Supported Paradigms 
 # Under-the-hood
 
-#RESOURCES
+# RESOURCES
 [JavaScript Textbook](https://eloquentjavascript.net/)
