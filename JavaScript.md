@@ -25,7 +25,7 @@
 >> Objects are written in key value pairs (like a dictionary in python). As objects in java have attributes - objects in JavaScript have properties. Object.create() Add to object after creation by: objectName.attribute = value; Access properties like dictionary in Python object[property] will return value of said property. delete object[property];
 
 # Under-the-hood
-> **JIT** - just in time compilation 
+> **JIT** - Just in Time Compilation 
 
 # RESOURCES
 [JavaScript Textbook](https://eloquentjavascript.net/)
