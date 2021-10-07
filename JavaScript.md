@@ -71,4 +71,6 @@
 # RESOURCES
 [JavaScript Textbook](https://eloquentjavascript.net/)     
 [Function Definitions ](https://www.w3schools.com/js/js_function_definition.asp)      
-[JavaScript vs. Python](https://www.computer.org/publications/tech-news/build-your-career/5-reasons-javascript-is-still-better-than-python)   
+[JavaScript vs. Python](https://www.computer.org/publications/tech-news/build-your-career/5-reasons-javascript-is-still-better-than-python)     
+[Arrays](https://www.w3schools.com/js/js_arrays.asp)
+  
