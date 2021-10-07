@@ -2,11 +2,17 @@
 > **Keywords**
 >> let   
 >> const    
->> function    
+>> function     
+>> **continue, break **
 
 > **Space and Line Brakes are not important**
 >> keep your code spaced to your liking - mostly to improve readability.  
->> Finish lines with **;**
+>> Finish lines with **;**  
+
+> Printing to console    
+>> console.log(); //Automatically does new line     
+>> formatting `${}`    
+>> formatter var definition --> see as Q1.   
 
 > **Function Definitions** 
 >> Declarations:   
