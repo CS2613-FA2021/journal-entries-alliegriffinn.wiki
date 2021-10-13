@@ -1,12 +1,12 @@
 # Syntax & Semantics
 > **Keywords**
->> let (used to declare limited scope variables)
->> var (used to declared a variable)        
->> const (read only reference value - cannot be changed)   
->> function (defines function in javascript)   
->> continue, break (similar to python - allows you to control flow of loops)         
->> async (defines a block of code that will return a promise automatically)     
->> await (waits for a promise to be returned to execute - combine with async)        
+>> _let_ (used to declare limited scope variables)
+>> _var_ (used to declared a variable)        
+>> _const_ (read only reference value - cannot be changed)   
+>> _function_ (defines function in javascript)   
+>> _continue_, _break_ (similar to python - allows you to control flow of loops)         
+>> _async_ (defines a block of code that will return a promise automatically)     
+>> _await_ (waits for a promise to be returned to execute - combine with async)        
 
 
 > **Space and Line Brakes are not important**
@@ -20,9 +20,9 @@
 
 > **Function Definitions** 
 >> Declarations:   
->>> **function** functionName(a) {   
->>>    return a+10;  
->>> }    
+>>> `function functionName(a) {`   
+>>>    `return a+10;`   
+>>> `} `   
      
 >> Expressions:  
 >>> `const func = **function** (a) {return a + 10};`   
@@ -65,13 +65,25 @@
 >> Programming that uses many reusable functions, **functions defined as seen above in Syntax and Semantics**.    
 >> Shorter code, less error prone.     
   
-> **Event Driven**     
-> 
+> **Event Driven Programming**     
+> Flow of programming is determined by events (could be user events, timing events ect.)       
+> This is usually done in a loop (or event loop) where listeners wait for a specific action or set of actions     
 
-> **Anonymous Functions**
 
+> **Anonymous Functions**     
+>> Functions without a name, that are often used as parameters for other functions or executed immediately after delcaration.   
+>> Have multiple definitions that follow some of the same conventions as regular functions.      
+>> Example:  `let add = (a,b) => a+b;`      
+>> Example:  `(function() { console.log("Function Executed");})(); `  //Note : This will execute immediately due to the trailing (). 
 
-> **Asynchronous Functions**
+> **Asynchronous Functions**   
+>> Makes use of async and await key words (see Syntax and Semantics) to allow for asynchronous execution of code. A asynchronous function contain 'await' statements that do not execute until a promise is returned.    
+>> Example:      
+>> `async function functionName(){`    
+>> `  //some statements `      
+>> `  result = await promiseFromAnotherFunction();`  
+>> `  //some statements `     
+>> `}`  
 
 # Under-the-hood
 > **JIT** - Just in Time Compilation    
@@ -96,6 +108,7 @@
 [JavaScript vs. Python](https://www.computer.org/publications/tech-news/build-your-career/5-reasons-javascript-is-still-better-than-python)     
 [Arrays](https://www.w3schools.com/js/js_arrays.asp) 
 [Libraries & Frameworks](https://generalassemb.ly/blog/what-is-a-javascript-library/)     
-[Paradgims](https://ageek.dev/js-paradigms)
+[Paradgims](https://ageek.dev/js-paradigms)   
+[Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)  
               
   
