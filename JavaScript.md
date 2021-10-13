@@ -139,5 +139,6 @@
 [Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)  
 [Engines](https://dzone.com/articles/how-javascript-engine-works)     
 [Stacks & Queues](https://www.telerik.com/blogs/stack-queue-javascript)  
+[Pros&Cons](https://www.freecodecamp.org/news/the-advantages-and-disadvantages-of-javascript/)
               
   
