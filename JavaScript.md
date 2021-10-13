@@ -41,14 +41,22 @@
  
 
 # Data Structures and Libraries
-> **JavaScript has 5 primitive values** --> primitives are immutable. 
->> string. 
->> number. 
->> boolean. 
->> null. 
->> undefined.    
+> **JavaScript has 5 primitive values** &rarr; primitives are immutable. **Everything else in JavaScript is an Object.**        
+>> string.   
+>> number.    
+>> boolean.     
+>> null.     
+>> undefined.           
 
-> **Everything in JavaScript is an Object.**  
+> Stacks in JavaScript
+>> It is acceptable to implement a stack in JavaScript using an array - push(item) and pop() functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions.   
+>> The push() and pop() methods have a time complexity of O(1). 
+ 
+
+> Queues in JavaScript     
+>> Queues are simple to implement. The enqueue method is analogous to the push(item) method and can be implemented by masking in a new function. The dequeue method is analogous to the shift() method.       
+>> As with stacks, you can create your own queue class &rarr; this is the most efficient way as you can implement a O(1) dequeue method.    
+>> The shift() methods has a time complexity of O(n) while the push() method still has time complexity O(1).     
 
 > **Libraries** (contain pre-written snippets of code, like functions)    
 >> JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.   
@@ -60,11 +68,10 @@
 >> Bootstrap, used for front end-development - Open Source with lots of powerful built-ins.    
 >> Vue.js, can be used as framework or library - Newer.      
 
-> Importing Libraries     
+> Importing    
 >> Different libraries can define different sets of functions.   
 >> write `const lib = require('./library')` to import a library
->> to use a function in the ./library write `lib.function()` &rarr; similar to an import as in python       
->>     
+>> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python                
 
 # Supported Paradigms 
 > **Object Oriented Programming**
@@ -97,11 +104,19 @@
 
 # Under-the-hood
 > **JIT** - Just in Time Compilation    
->> Comments on this topic
-    
+>> This means that when a javascript program is run, it is compiled.    
+>> The program is not compiled all at once, it is only compiled as it is executed. 
+   
 > **First-Class Functions**       
->> Allows you to assign functions to variables and pass them into other functions.      
->> Example :  
+>> Allows you to assign functions to variables and pass them into other functions.   
+>> In other words, this means that you can treat functions like any other variable of the language.
+![Photo from: https://www.yazeedb.com/posts/learn-closures-in-6-minutes](https://www.yazeedb.com/media/imgs-closures-in-6-minutes/winnie.jpeg)       
+
+> **Javascript Engines**     
+>> Javascript uses engines to convert high level code to machine readable code using a compiler.     
+>> Anyone can write a javascript engine and there are many different ways to do so.     
+>> Popular engines include: V8 and Spider Monkey 
+ 
 
 # Compare and Contrast
 > **Comparison between Javascript and other programming languages!**  
@@ -112,6 +127,7 @@
 |  Python 	|   	|   	|   	|   	|
 |  Java	|   	|   	|   	|   	|
 |  C++  |       |       |       |       |       |
+
 # RESOURCES & REFERENCES
 [JavaScript Textbook](https://eloquentjavascript.net/)     
 [Function Definitions ](https://www.w3schools.com/js/js_function_definition.asp)      
@@ -120,5 +136,6 @@
 [Libraries & Frameworks](https://generalassemb.ly/blog/what-is-a-javascript-library/)     
 [Paradgims](https://ageek.dev/js-paradigms)   
 [Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)  
+[Engines](https://dzone.com/articles/how-javascript-engine-works)  
               
   
