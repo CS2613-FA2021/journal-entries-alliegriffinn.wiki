@@ -31,7 +31,14 @@
 > **Comments**  
 >> 
 >> single line comments &rarr; // This is a single line comment     
->> multi line comments &rarr;  /* This is comment that can extend multiple lines */.     
+>> multi line comments &rarr;  /* This is comment that can extend multiple lines */.      
+
+> **Loops**
+>> `for(let x in object){};` &rarr; similar to python      
+>> `for(let i=0; i<someCondition; i++){}`   
+>> `while(someCondition){}`     
+>> `if/else` &rarr; similar to java.       
+ 
 
 # Data Structures and Libraries
 > **JavaScript has 5 primitive values** --> primitives are immutable. 
@@ -39,10 +46,7 @@
 >> number. 
 >> boolean. 
 >> null. 
->> undefined.  
-    
-> **For loops**
->> `for(let x in object){};` &rarr; similar to python   
+>> undefined.    
 
 > **Everything in JavaScript is an Object.**  
 
@@ -66,8 +70,8 @@
 >> Shorter code, less error prone.     
   
 > **Event Driven Programming**     
-> Flow of programming is determined by events (could be user events, timing events ect.)       
-> This is usually done in a loop (or event loop) where listeners wait for a specific action or set of actions     
+>> Flow of programming is determined by events (could be user events, timing events ect.)       
+>> This is usually done in a loop (or event loop) where listeners wait for a specific action or set of actions     
 
 
 > **Anonymous Functions**     
