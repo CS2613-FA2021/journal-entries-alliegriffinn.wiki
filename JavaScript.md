@@ -118,15 +118,16 @@
 >> Popular engines include: V8 and Spider Monkey 
  
 
-# Compare and Contrast
-> **Comparison between Javascript and other programming languages!**  
+# Pros and Cons
 
-| **Language** 	| Strength  	| General Performance    | Ease-of-Use   	| Comments   	|
-|---	|---	|---	|---	|---	|
-|  JavaScript 	| Website Development, Popular with Experienced Developers                   	|   	|   	|   	|
-|  Python 	|   	|   	|   	|   	|
-|  Java	|   	|   	|   	|   	|
-|  C++  |       |       |       |       |       |
+
+| **Pros**                            	| **Cons**                                              |
+|-------------------------------------	|---------------------------------------------------	|
+| Good for Web Development            	| Different Browsers can Interpret Code Diffrently  	|
+| Makes Interactive Web Pages         	| Client Side Security                              	|
+| Popular with Experienced Developers 	|                                                   	|
+
+>> Paragraph going into more details
 
 # RESOURCES & REFERENCES
 [JavaScript Textbook](https://eloquentjavascript.net/)     
