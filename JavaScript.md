@@ -14,9 +14,20 @@
 >> Finish lines with **;**  
 
 > Printing to console    
->> console.log(); //Automatically does new line     
+>> `console.log();` //Automatically does new line     
 >> formatting `${}`    
->> formatter var definition --> see as Q1.   
+>> You can also define a formatter function, using built in JavaScript functionality.  
+>> Example:    
+>> `var formatter = new Intl.NumberFormat('en-US', { `        
+>>  `style: 'currency',`  
+>>  `currency: 'USD',`      
+>> `});`    
+>> There are many parameters that can be modified. More options can be found here &rarr; [formatter information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat).      
+
+> Classes
+>> Syntax     
+>> use    
+  
 
 > **Function Definitions** 
 >> Declarations:   
@@ -28,8 +39,7 @@
 >>> `const func = **function** (a) {return a + 10};`   
 >>> `const func = (a) => a + 10;`     
 
-> **Comments**  
->> 
+> **Comments**       
 >> single line comments &rarr; // This is a single line comment     
 >> multi line comments &rarr;  /* This is comment that can extend multiple lines */.      
 
@@ -139,6 +149,7 @@
 [Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)  
 [Engines](https://dzone.com/articles/how-javascript-engine-works)     
 [Stacks & Queues](https://www.telerik.com/blogs/stack-queue-javascript)  
-[Pros&Cons](https://www.freecodecamp.org/news/the-advantages-and-disadvantages-of-javascript/)
+[Pros&Cons](https://www.freecodecamp.org/news/the-advantages-and-disadvantages-of-javascript/)      
+[Formatter Information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)  
               
   
