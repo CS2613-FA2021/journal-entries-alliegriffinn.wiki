@@ -58,7 +58,13 @@
 > **Frameworks** (contain full frameworks, that just need to be edited) 
 >> Angular JS, used to create front end of web apps - Open Source.     
 >> Bootstrap, used for front end-development - Open Source with lots of powerful built-ins.    
->> Vue.js, can be used as framework or library - Newer.   
+>> Vue.js, can be used as framework or library - Newer.      
+
+> Importing Libraries     
+>> Different libraries can define different sets of functions.   
+>> write `const lib = require('./library')` to import a library
+>> to use a function in the ./library write `lib.function()` &rarr; similar to an import as in python       
+>>     
 
 # Supported Paradigms 
 > **Object Oriented Programming**
