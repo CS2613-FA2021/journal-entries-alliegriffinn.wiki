@@ -136,6 +136,7 @@
 [Libraries & Frameworks](https://generalassemb.ly/blog/what-is-a-javascript-library/)     
 [Paradgims](https://ageek.dev/js-paradigms)   
 [Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)  
-[Engines](https://dzone.com/articles/how-javascript-engine-works)  
+[Engines](https://dzone.com/articles/how-javascript-engine-works)     
+[Stacks & Queues](https://www.telerik.com/blogs/stack-queue-javascript)  
               
   
