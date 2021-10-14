@@ -13,7 +13,7 @@
 >> keep your code spaced to your liking - mostly to improve readability.  
 >> Finish lines with **;**  
 
-> Printing to console    
+> **Printing to console**    
 >> `console.log();` //Automatically does new line     
 >> formatting `${}`    
 >> You can also define a formatter function, using built in JavaScript functionality.  
@@ -24,9 +24,15 @@
 >> `});`    
 >> There are many parameters that can be modified. More options can be found here &rarr; [formatter information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat).      
 
-> Classes
->> Syntax     
->> use    
+> **Classes**
+>> You can define a class via declaration &rarr; think java classes.   
+>> `class ClassName{`     
+>> `constructor()`           
+>> `}`         
+>> You can access instance variables of a class via:      
+>> `classInsance.instanceVariable;`       
+>> There are private and public field declarations in Javascript like there are private and public instance variables in Java.    
+>> public fields are declared in the class as `variable = 4;` where as private fields are declared in the class as `#variable = 4;`     
   
 
 > **Function Definitions** 
@@ -58,12 +64,12 @@
 >> null.     
 >> undefined.           
 
-> Stacks in JavaScript
+> **Stacks in JavaScript**
 >> It is acceptable to implement a stack in JavaScript using an array - push(item) and pop() functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions.   
 >> The push() and pop() methods have a time complexity of O(1). 
  
 
-> Queues in JavaScript     
+> **Queues in JavaScript**     
 >> Queues are simple to implement. The enqueue method is analogous to the push(item) method and can be implemented by masking in a new function. The dequeue method is analogous to the shift() method.       
 >> As with stacks, you can create your own queue class &rarr; this is the most efficient way as you can implement a O(1) dequeue method.    
 >> The shift() methods has a time complexity of O(n) while the push() method still has time complexity O(1).     
@@ -78,7 +84,7 @@
 >> Bootstrap, used for front end-development - Open Source with lots of powerful built-ins.    
 >> Vue.js, can be used as framework or library - Newer.      
 
-> Importing    
+> **Importing**        
 >> Different libraries can define different sets of functions.   
 >> write `const lib = require('./library')` to import a library
 >> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python                
@@ -130,7 +136,6 @@
 
 # Pros and Cons
 
-
 | **Pros**                            	| **Cons**                                              |
 |-------------------------------------	|---------------------------------------------------	|
 | Good for Web Development            	| Different Browsers can Interpret Code Diffrently  	|
@@ -150,6 +155,7 @@
 [Engines](https://dzone.com/articles/how-javascript-engine-works)     
 [Stacks & Queues](https://www.telerik.com/blogs/stack-queue-javascript)  
 [Pros&Cons](https://www.freecodecamp.org/news/the-advantages-and-disadvantages-of-javascript/)      
-[Formatter Information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)  
+[Formatter Information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)     
+[Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)            
               
   
