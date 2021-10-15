@@ -1,4 +1,4 @@
-# Welcome to Allie's Journal wiki!
+# Welcome to Allie's Super Sick Journal wiki!
 
 ## [Python 🐍](https://github.com/CS2613-FA2021/journal-entries-alliegriffinn/wiki/Python)
 
