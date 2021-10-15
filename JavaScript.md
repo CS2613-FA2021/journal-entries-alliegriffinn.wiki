@@ -1,9 +1,9 @@
 # Syntax & Semantics
 > **Keywords**
->> _let_ (used to declare limited scope variables)
->> _var_ (used to declared a variable)        
->> _const_ (read only reference value - cannot be changed)   
->> _function_ (defines function in javascript)   
+>> _let_ (used to declare limited scope variables)  &rarr; `let i = 0;`        
+>> _var_ (used to declared a variable) &rarr; `var i = 0;`       
+>> _const_ (read only reference value - cannot be changed) &rarr; `const i = 0;`  
+>> _function_ (defines function in javascript)  &rarr; `function funcName(){...`     
 >> _continue_, _break_ (similar to python - allows you to control flow of loops)         
 >> _async_ (defines a block of code that will return a promise automatically)     
 >> _await_ (waits for a promise to be returned to execute - combine with async)        
@@ -57,22 +57,43 @@
  
 
 # Data Structures and Libraries
-> **JavaScript has 5 primitive values** &rarr; primitives are immutable. **Everything else in JavaScript is an Object.**        
->> string.   
->> number.    
->> boolean.     
->> null.     
->> undefined.           
+> **JavaScript has 6 primitive values** &rarr; primitives are immutable. **Everything else in JavaScript is an Object.** 
+>> _Note: All primitive data types (except for undefined) have primitive wrapper objects!_          
+       
+>> string.     
+>>> String primitives are enclosed in one of the following &rarr; `"This is a string."` `'This is a string'`  ``This is a string.``.         
+>>> Characters can be accessed using `str.charAt(index)` or `str[index]`           
+  
+>> number.     
+>>> Primitive wrapper object to represent integers and decimals.       
+>>> This one is confusing see [documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) for more information.      
+   
+>> boolean.   
+>>> True/False value in Javascript. Comparison expressions can evaluate to booleans `(15<=20) = True;`.   
+>>> _Like python_, everything with a value evaluates to True in Javascript. Everything that is undefined, null, empty or 0 evaluates to False.        
+    
+>> undefined.    
+>>> This is the value of a variable that has been declared but not yet assigned.    
+>>> `var i; //i = undefined`   
+ 
+>> symbol. 
+>>> Use the built in `Symbol()` to return a primitive symbol datatype.      
+>>> Newly added to Javascript in 2015 - main purpose is to use them as unique identifier keys in objects.    
+>>> This is similar to the _uuid object in python_.       
+
+>> bigint.  
+>>> represents whole numbers larger than 2^53 - 1.    
+          
 
 > **Stacks in JavaScript**
->> It is acceptable to implement a stack in JavaScript using an array - push(item) and pop() functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions.   
->> The push() and pop() methods have a time complexity of O(1). 
+>> It is acceptable to implement a stack in JavaScript using an array - `push(item)` and `pop()` functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions.   
+>> The `push()` and `pop()` methods have a time complexity of O(1). 
  
 
 > **Queues in JavaScript**     
->> Queues are simple to implement. The enqueue method is analogous to the push(item) method and can be implemented by masking in a new function. The dequeue method is analogous to the shift() method.       
+>> Queues are simple to implement. The enqueue method is analogous to the `push(item)` method and can be implemented by masking in a new function. The dequeue method is analogous to the `shift()` method.       
 >> As with stacks, you can create your own queue class &rarr; this is the most efficient way as you can implement a O(1) dequeue method.    
->> The shift() methods has a time complexity of O(n) while the push() method still has time complexity O(1).     
+>> The `shift()` method has a time complexity of O(n) while the `push()` method still has time complexity O(1).     
 
 > **Libraries** (contain pre-written snippets of code, like functions)    
 >> JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.   
@@ -100,8 +121,10 @@
   
 > **Event Driven Programming**     
 >> Flow of programming is determined by events (could be user events, timing events ect.)       
->> This is usually done in a loop (or event loop) where listeners wait for a specific action or set of actions     
+>> This is usually done in a loop (or event loop) where listeners wait for a specific action or set of actions       
 
+> **Imperative **         
+>>   
 
 > **Anonymous Functions**     
 >> Functions without a name, that are often used as parameters for other functions or executed immediately after delcaration.   
@@ -134,15 +157,17 @@
 >> Popular engines include: V8 and Spider Monkey 
  
 
-# Pros and Cons
+# Allie's Pros and Cons
 
-| **Pros**                            	| **Cons**                                              |
+| **Pros**  👍🏻                          | **Cons**  👎🏻                                             |
 |-------------------------------------	|---------------------------------------------------	|
-| Good for Web Development            	| Different Browsers can Interpret Code Diffrently  	|
-| Makes Interactive Web Pages         	| Client Side Security                              	|
-| Popular with Experienced Developers 	|                                                   	|
+| Can execute statements without main method (no structure needed).  | There are many ways to do the exact same thing, this can be confusing.	|
+| Easy web development like in Assignment Q3.         	| Wrapper classes can be confusing to work with and make primitives much more complicated than other languages.        |
+| Popular language, so it is good to know for future projects or job opportunities. | Syntax is much stricter than Python (more similar to Java) -  I find it less user friendly.                                                	|
 
->> Paragraph going into more details
+> I have never seen or written Javascript code, so I found this block to be a great learning experience. I enjoy that javascript does not need to be compiled (less work to test for me!) and I like the simplicity of being able to execute statements without setting up a main method structure. Having exposure to languages as popular as Javascript is always a good thing, as it allows me to contribute to different projects and in-turn makes me more employable.  
+>         
+> I find that Javascript is much less user friendly than Python. There are many different ways to do complete essentially the same task. For example, most primitive data types have wrapper classes. This means that you can declare a string 4 ways!!!!!! This makes reading other peoples code very confusing because they could be doing the same thing as you but following a different convention. The keywords let, var and const are not equivalent but for some use cases all three would be adequate. This can be frustrating for newer programmers as their code could work perfectly but could have small technical discrepancies. The syntax of Javascript is stricter than that of Pyhton. This is not a huge deal, but can lead to lots of small syntax errors.   
 
 # RESOURCES & REFERENCES
 [JavaScript Textbook](https://eloquentjavascript.net/)     
@@ -156,6 +181,10 @@
 [Stacks & Queues](https://www.telerik.com/blogs/stack-queue-javascript)  
 [Pros&Cons](https://www.freecodecamp.org/news/the-advantages-and-disadvantages-of-javascript/)      
 [Formatter Information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)     
-[Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)            
+[Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)             
+[Booleans ](https://www.w3schools.com/js/js_booleans.asp)              
+[Symbols 1](https://levelup.gitconnected.com/everything-you-need-to-know-about-javascript-symbols-24650a163038)         
+[Symbols 2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)     
+[Bigint](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)           
               
   
