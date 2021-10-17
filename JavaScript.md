@@ -119,7 +119,7 @@
 >> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python                
 
 # Supported Paradigms 
-> Javascript allows users to use a variety of paradigms and combine paradigms where needed.       
+> Javascript allows users to use a variety of paradigms and combine paradigms for a multi-paradigm approach where needed.       
 
 > **Object Oriented Programming**
 >> Everything in JavaScript that is not primitive is an object. Objects are written as key value pairs with keyword **let**.     
