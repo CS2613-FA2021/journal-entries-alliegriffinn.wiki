@@ -1,7 +1,7 @@
 
 ***
   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This journal outlines the basics of programming in **JavaScript (JS)**. It contains four distinct sections - Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood - along with a Pro's and Con's section that contains my personal reflection on the language. All references are linked at the end of the journal with the same name as their heading in the journal.  Enjoy! 😄  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This journal outlines the basics of programming in **JavaScript (JS)**. It contains four distinct sections - Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood - along with a Pro's and Con's section that contains my personal reflection on the language. Some trickier subsections contain in line resources but all references are linked at the end of the journal with the same name as their heading in the journal.  Enjoy! 😄  
 
 ***
 
