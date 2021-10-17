@@ -1,3 +1,11 @@
+
+***
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This journal outlines the basics of programming in **JavaScript (JS)**. It contains four distinct sections - Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood - along with a Pro's and Con's section that contains my personal reflection on the language. All references are linked at the end of the journal with the same name as their heading in the journal.  Enjoy! 😄  
+
+***
+
+
 # Syntax & Semantics
 > **Keywords**
 >> _let_ (used to declare limited scope variables)  &rarr; `let i = 0;`        
@@ -18,10 +26,10 @@
 >> formatting `${}`    
 >> You can also define a formatter function, using built in JavaScript functionality.  
 >> Example:    
->> `var formatter = new Intl.NumberFormat('en-US', { `        
->>  `style: 'currency',`  
->>  `currency: 'USD',`      
->> `});`    
+     `var formatter = new Intl.NumberFormat('en-US', { `        
+       `style: 'currency',`  
+       `currency: 'USD',`      
+     `});`    
 >> There are many parameters that can be modified. More options can be found here &rarr; [formatter information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat).      
 
 > **Classes**
@@ -56,7 +64,7 @@
 >> `if/else` &rarr; similar to java.       
  
 
-# Data Structures and Libraries
+# Data Structures & Libraries
 > **JavaScript has 6 primitive values** &rarr; primitives are immutable. **Everything else in JavaScript is an Object.** 
 >> _Note: All primitive data types (except for undefined) have primitive wrapper objects!_          
        
@@ -195,6 +203,3 @@
 [Bigint](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)      
 [Imperative Programming](https://medium.com/weekly-webtips/imperative-vs-declarative-programming-in-javascript-25511b90cdb7)     
 [JS Execution](https://gorillalogic.com/blog/understanding-javascript-under-the-hood/)        
-       
-                
-  
