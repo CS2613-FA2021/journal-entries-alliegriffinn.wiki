@@ -111,6 +111,8 @@
 >> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python                
 
 # Supported Paradigms 
+> Javascript allows users to use a variety of paradigms and combine paradigms where needed.       
+
 > **Object Oriented Programming**
 >> Everything in JavaScript that is not primitive is an object. Objects are written as key value pairs with keyword **let**.     
 >> Objects are written in key value pairs (like a dictionary in python). As objects in java have attributes - objects in JavaScript have properties. Object.create() Add to object after creation by: objectName.attribute = value; Access properties like dictionary in Python object[property] will return value of said property. delete object[property];      
@@ -123,11 +125,12 @@
 >> Flow of programming is determined by events (could be user events, timing events ect.)       
 >> This is usually done in a loop (or event loop) where listeners wait for a specific action or set of actions       
 
-> **Imperative **         
->>   
+> **Imperative Programming**         
+>> Javascript allows you to do tell the computer what to do using statements and variables.    
+>> You can directly change the state of something in JavaScript. An example I saw was changing the colour of a background element directly through a few lines of code. If this was declarative, you would tell the computer you want to change the background and it would do it for you.         
 
 > **Anonymous Functions**     
->> Functions without a name, that are often used as parameters for other functions or executed immediately after delcaration.   
+>> Functions without a name, that are often used as parameters for other functions or executed immediately after declaration.   
 >> Have multiple definitions that follow some of the same conventions as regular functions.      
 >> Example:  `let add = (a,b) => a+b;`      
 >> Example:  `(function() { console.log("Function Executed");})(); `  //Note : This will execute immediately due to the trailing (). 
@@ -153,8 +156,12 @@
 
 > **Javascript Engines**     
 >> Javascript uses engines to convert high level code to machine readable code using a compiler.     
->> Anyone can write a javascript engine and there are many different ways to do so.     
->> Popular engines include: V8 and Spider Monkey 
+>> Anyone can write a javascript engine and there are many different ways to do so. The engine is the mechanism that generates the keyword `this`.            
+>> Popular engines include: V8 and Spider Monkey       
+
+> **Javascript Execution**
+>> Initially during execution, every line of code is scanned and space is set aside for variables and functions.    
+>> Even though every line of code is scanned for memory purposes, no code is executed until it is called **(See JIT)**. This means that sections fo your code may contain bugs that are un-caught with certain test cases. You cannot be sure that your code has good logic and syntax until every path of the code is tested.        
  
 
 # Allie's Pros and Cons
@@ -185,6 +192,9 @@
 [Booleans ](https://www.w3schools.com/js/js_booleans.asp)              
 [Symbols 1](https://levelup.gitconnected.com/everything-you-need-to-know-about-javascript-symbols-24650a163038)         
 [Symbols 2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)     
-[Bigint](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)           
-              
+[Bigint](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)      
+[Imperative Programming](https://medium.com/weekly-webtips/imperative-vs-declarative-programming-in-javascript-25511b90cdb7)     
+[JS Execution](https://gorillalogic.com/blog/understanding-javascript-under-the-hood/)        
+       
+                
   
