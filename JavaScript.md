@@ -73,7 +73,7 @@
 >>> Characters can be accessed using `str.charAt(index)` or `str[index]`           
   
 >> number.     
->>> Primitive wrapper object to represent integers and decimals.       
+>>> Primitive wrapper object to represent integers and decimals. The number primitive represents integers and decimals in floating point values. You can express numbers in a variety of forms including, binary, hex and octal.          
 >>> This one is confusing see [documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) for more information.      
    
 >> boolean.   
