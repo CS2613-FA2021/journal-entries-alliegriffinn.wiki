@@ -119,7 +119,11 @@
 > **Importing**        
 >> Different libraries can define different sets of functions.   
 >> write `const lib = require('./library')` to import a library
->> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python                
+>> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python       
+>> If you are importing a module you wrote, you must include a `module.exports = { vars, funcs, ect. }` in teh file you are importing.    
+>> Importing can take many shapes in JasvaScript - another thing that can be done too many ways! Take a look at the Importing and Exporting references to find out more.     
+        
+               
 
 # Supported Paradigms 
 > Javascript allows users to use a variety of paradigms and combine paradigms for a multi-paradigm approach where needed.       
@@ -206,4 +210,8 @@
 [Bigint](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)      
 [Imperative Programming](https://medium.com/weekly-webtips/imperative-vs-declarative-programming-in-javascript-25511b90cdb7)     
 [JS Execution](https://gorillalogic.com/blog/understanding-javascript-under-the-hood/)       
-[Arrays](https://www.w3schools.com/js/js_arrays.asp)    
+[Arrays](https://www.w3schools.com/js/js_arrays.asp)      
+[Importing](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)   
+[Exporting ](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)         
+  
+
