@@ -70,14 +70,18 @@
        
 >> string.     
 >>> String primitives are enclosed in one of the following &rarr; `"This is a string."` `'This is a string'`  ``This is a string.``.         
->>> Characters can be accessed using `str.charAt(index)` or `str[index]`           
+>>> Characters can be accessed using `str.charAt(index)` or `str[index]`.   
+>>> There are lots of methods for strings. A few examples: `concat()`, `slice()`, `replace()`, `endsWidth()`.   
+            
   
 >> number.     
->>> Primitive wrapper object to represent integers and decimals. The number primitive represents integers and decimals in floating point values. You can express numbers in a variety of forms including, binary, hex and octal.          
+>>> Primitive wrapper object to represent integers and decimals. The number primitive represents integers and decimals in floating point values. You can express numbers in a variety of forms including, binary, hex and octal.     
+>>> Number object has several properties that could be useful. For example: `Number.isSafe()` and `Number.isInteger()`.              
 >>> This one is confusing see [documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) for more information.      
    
 >> boolean.   
->>> True/False value in Javascript. Comparison expressions can evaluate to booleans `(15<=20) = True;`.   
+>>> True/False value in Javascript. Comparison expressions can evaluate to booleans `(15<=20) = True;`.     
+>>> Using the Boolean wrapper class can become confusing, as a new Boolean object with value false will evaluate to true in an `if(bool)` statement. I would avoid using the wrapper class for simplicity.      
 >>> _Like python_, everything with a value evaluates to True in Javascript. Everything that is undefined, null, empty or 0 evaluates to False.        
     
 >> undefined.    
