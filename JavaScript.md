@@ -66,7 +66,7 @@
 
 # Data Structures & Libraries
 > **JavaScript has 6 primitive values** &rarr; primitives are immutable. **Everything else in JavaScript is an Object.** 
->> _Note: All primitive data types (except for undefined) have primitive wrapper objects!_          
+>> _Note: All primitive data types Number, String, and Boolean have primitive wrapper objects!_          
        
 >> string.     
 >>> String primitives are enclosed in one of the following &rarr; `"This is a string."` `'This is a string'`  ``This is a string.``.         
