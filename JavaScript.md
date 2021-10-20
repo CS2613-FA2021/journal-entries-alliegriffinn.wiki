@@ -97,7 +97,9 @@
 >>> represents whole numbers larger than 2^53 - 1.    
 
 > **Arrays in JavaScript**    
->> 
+>> `const arr1 = ["Name1", "Name2" .... "Namei"];`.   
+>> Like arrays in other languages, arrays in javascript hold lists of values - ideal for keeping track of values or iterating through values.   
+>> You can access a value at a particular index with `array[index]`, continuing the example above `arr1[1]` returns `"Name2`. `array.length` will return the length of the array.
       
 
 > **Stacks in JavaScript**
