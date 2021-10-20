@@ -120,8 +120,8 @@
 >> Different libraries can define different sets of functions.   
 >> write `const lib = require('./library')` to import a library
 >> to use a function in the `./library` write `lib.function()` &rarr; similar to an import as in python       
->> If you are importing a module you wrote, you must include a `module.exports = { vars, funcs, ect. }` in teh file you are importing.    
->> Importing can take many shapes in JasvaScript - another thing that can be done too many ways! Take a look at the Importing and Exporting references to find out more.     
+>> If you are importing a module you wrote, you must include a `module.exports = { vars, funcs, ect. }` in the file you are importing.    
+>> Importing can take many shapes in JavaScript - another thing that can be done too many ways! Take a look at the Importing and Exporting references to find out more.     
         
                
 
