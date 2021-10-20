@@ -91,7 +91,10 @@
 
 >> bigint.  
 >>> represents whole numbers larger than 2^53 - 1.    
-          
+
+> **Arrays in JavaScript**    
+>> 
+      
 
 > **Stacks in JavaScript**
 >> It is acceptable to implement a stack in JavaScript using an array - `push(item)` and `pop()` functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions.   
@@ -202,4 +205,5 @@
 [Symbols 2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)     
 [Bigint](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)      
 [Imperative Programming](https://medium.com/weekly-webtips/imperative-vs-declarative-programming-in-javascript-25511b90cdb7)     
-[JS Execution](https://gorillalogic.com/blog/understanding-javascript-under-the-hood/)        
+[JS Execution](https://gorillalogic.com/blog/understanding-javascript-under-the-hood/)       
+[Arrays](https://www.w3schools.com/js/js_arrays.asp)    
