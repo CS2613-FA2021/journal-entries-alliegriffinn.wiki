@@ -14,9 +14,14 @@
 >> _function_ (defines function in javascript)  &rarr; `function funcName(){...`     
 >> _continue_, _break_ (similar to python - allows you to control flow of loops)         
 >> _async_ (defines a block of code that will return a promise automatically)     
->> _await_ (waits for a promise to be returned to execute - combine with async)        
+>> _await_ (waits for a promise to be returned to execute - combine with async)     
 
-
+> **Equalities**       
+>> `==` will consider two variables equal if they have the same value.      
+>> `===` will only consider two variables the same if they have the sam value and type. 
+>> `!=` will return True if variables are NOT equal.  
+   
+     
 > **Space and Line Brakes are not important**
 >> keep your code spaced to your liking - mostly to improve readability.  
 >> Finish lines with **;**  
@@ -222,6 +227,7 @@
 [Arrays](https://www.w3schools.com/js/js_arrays.asp)      
 [Importing](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)   
 [Exporting ](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)     
-[undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)        
+[undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)     
+[Strict Equalities](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality)      
   
 
