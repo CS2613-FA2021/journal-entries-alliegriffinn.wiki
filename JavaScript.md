@@ -111,14 +111,30 @@
       
 
 > **Stacks in JavaScript**
->> It is acceptable to implement a stack in JavaScript using an array - `push(item)` and `pop()` functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions.   
->> The `push()` and `pop()` methods have a time complexity of O(1). 
+>> It is acceptable to implement a stack in JavaScript using an array - `push(item)` and `pop()` functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions. Note - no built in peek() methods is available for arrays.       
+>> The `push()` and `pop()` methods have a time complexity of O(1).   
+>>  
+    //Example Stack                      
+    const stack = [];     
+    stack.push(1); //now stack = [1]      
+    stack.push(2); //now stack = [1,2]     
+    stack.pop(); //now stack = [1];       
  
 
 > **Queues in JavaScript**     
 >> Queues are simple to implement. The enqueue method is analogous to the `push(item)` method and can be implemented by masking in a new function. The dequeue method is analogous to the `shift()` method.       
->> As with stacks, you can create your own queue class &rarr; this is the most efficient way as you can implement a O(1) dequeue method.    
->> The `shift()` method has a time complexity of O(n) while the `push()` method still has time complexity O(1).     
+>> As with stacks, you can create your own queue class &rarr; this is the most efficient way as you can implement a O(1) dequeue method. Note - no built in peek() methods is available for arrays.       
+>> The `shift()` method has a time complexity of O(n) while the `push()` method still has time complexity O(1).        
+>>        
+     //Example Queue     
+     const queue = [];     
+     queue.push(1);      
+     queue.push(2);      
+     queue.push(3); //now queue = [1,2,3];      
+     let x = queue.shift();       
+     console.log(`${x}`);      
+     $ 1            
+ 
 
 > **Libraries** (contain pre-written snippets of code, like functions)    
 >> JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.   
@@ -166,12 +182,13 @@
 
 > **Asynchronous Functions**   
 >> Makes use of async and await key words (see Syntax and Semantics) to allow for asynchronous execution of code. A asynchronous function contain 'await' statements that do not execute until a promise is returned.    
->> Example:      
->> `async function functionName(){`    
->> `  //some statements `      
->> `  result = await promiseFromAnotherFunction();`  
->> `  //some statements `     
->> `}`  
+>> Example: 
+             
+    async function functionName(){    
+       //some statements       
+       result = await promiseFromAnotherFunction();  
+       //some statements      
+    } 
 
 # Under-the-hood
 > **JIT** - Just in Time Compilation    
