@@ -29,13 +29,15 @@
 > **Printing to console**    
 >> `console.log();` //Automatically does new line     
 >> formatting `${}`    
->> You can also define a formatter function, using built in JavaScript functionality.  
->> Example:    
-     `var formatter = new Intl.NumberFormat('en-US', { `        
-       `style: 'currency',`  
-       `currency: 'USD',`      
-     `});`    
->> There are many parameters that can be modified. More options can be found here &rarr; [formatter information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat).      
+>> You can also define a formatter function, using built in JavaScript functionality.    
+>> There are many parameters that can be modified. More options can be found here &rarr; [formatter information](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat). 
+
+     //Example Formatter 
+     var formatter = new Intl.NumberFormat('en-US', {         
+       style: 'currency',  
+       currency: 'USD',      
+     });
+         
 
 > **Classes**
 >> You can define a class via declaration &rarr; think java classes.   
