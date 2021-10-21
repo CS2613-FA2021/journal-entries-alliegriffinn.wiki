@@ -85,8 +85,11 @@
 >>> _Like python_, everything with a value evaluates to True in Javascript. Everything that is undefined, null, empty or 0 evaluates to False.        
     
 >> undefined.    
->>> This is the value of a variable that has been declared but not yet assigned.    
->>> `var i; //i = undefined`   
+>>> This is the value of a variable that has been declared but not yet assigned. This can be useful in a program in if statements. If you only assign a variable in a specific flow of your code, you can check if it has been assigned at the current moment (example below).     
+>>> `var i; //i = undefined`  
+>>> `var x;`      
+>>> `if(x === undefined){//do something};` &rarr; This will execute!    
+
  
 >> symbol. 
 >>> Use the built in `Symbol()` to return a primitive symbol datatype.      
@@ -218,6 +221,7 @@
 [JS Execution](https://gorillalogic.com/blog/understanding-javascript-under-the-hood/)       
 [Arrays](https://www.w3schools.com/js/js_arrays.asp)      
 [Importing](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)   
-[Exporting ](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)         
+[Exporting ](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)     
+[undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)        
   
 
