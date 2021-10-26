@@ -111,10 +111,6 @@
 >> Like arrays in other languages, arrays in javascript hold lists of values - ideal for keeping track of values or iterating through values.   
 >> You can access a value at a particular index with `array[index]`, continuing the example above `arr1[1]` returns `"Name2`. `array.length` will return the length of the array.
 
-> **JSON in Javascript**      
-
-
-      
 
 > **Stacks in JavaScript**
 >> It is acceptable to implement a stack in JavaScript using an array - `push(item)` and `pop()` functions exist in the language and will work as expected. You can also set up a Stack class in Javascript with a constructor, push and pop methods but these will just mask default push and pop functions. Note - no built in peek() methods is available for arrays.       
