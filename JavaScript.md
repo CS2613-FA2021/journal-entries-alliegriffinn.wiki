@@ -145,7 +145,9 @@
 > **Libraries** (contain pre-written snippets of code, like functions)    
 >> JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.   
 >> REACT JS, helps developers build UI's - Most widely used and very "smart".     
->> D3.js, document manipulations based on data - Supports HTML, CSS, SVG.   
+>> D3.js, document manipulations based on data - Supports HTML, CSS, SVG.       
+>> JEST.    
+
      
 > **Frameworks** (contain full frameworks, that just need to be edited) 
 >> Angular JS, used to create front end of web apps - Open Source.     
