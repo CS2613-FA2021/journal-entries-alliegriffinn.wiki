@@ -146,7 +146,7 @@
 >> JQUERY, simplifies HTML, DOM, CSS - Good for Web Development.   
 >> REACT JS, helps developers build UI's - Most widely used and very "smart".     
 >> D3.js, document manipulations based on data - Supports HTML, CSS, SVG.       
->> JEST.    
+>> JEST is used for unit testing and integration testing in Javascript. It is quiet simple to implement and by following the Jest docs linked [here](https://jestjs.io/docs/getting-started) you can set up simple equivalence tests.       
 
      
 > **Frameworks** (contain full frameworks, that just need to be edited) 
@@ -199,9 +199,27 @@
     }      
 
 
-> **API Calls** 
+> **HTTP Requests** 
+>> Javascript is able to do http requests seamlessly with XMLHttpRequests Module. This module follows a simple set up and allows you to interact with API through various endpoints.  Below is an example of an XMLHttpRequest set up in JS. For more see [here.](https://www.w3schools.com/xml/xml_http.asp)          
+  
+    const data = null;
 
+    const xhr = new XMLHttpRequest(); //create XML object
+    xhr.withCredentials = true;
 
+    xhr.addEventListener("readystatechange", function () {
+	    if (this.readyState === this.DONE) {
+		    console.log(this.responseText);
+                    //In here you can manipulate the responseText to get the info you need from the request
+	    }
+    });
+
+    xhr.open("GET", "https://imdb8.p.rapidapi.com/ENDPOINT-YOU-ARE-TESTING");
+    xhr.setRequestHeader("x-rapidapi-host", "imdb8.p.rapidapi.com");
+    xhr.setRequestHeader("x-rapidapi-key", APIKEY);
+
+    xhr.send(data);    
+ 
 
 # Under-the-hood
 > **JIT** - Just in Time Compilation    
@@ -258,6 +276,7 @@
 [Exporting ](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)     
 [undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)     
 [Strict Equalities](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality)     
-[JEST](https://jestjs.io/docs/getting-started)           
+[JEST](https://jestjs.io/docs/getting-started)            
+[XML Requests](https://www.w3schools.com/xml/xml_http.asp)                  
      
 
