@@ -257,6 +257,7 @@
 [Importing](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)   
 [Exporting ](https://developer.mozilla.org/en-US/docs/web/javascript/reference/statements/export)     
 [undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)     
-[Strict Equalities](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality)      
-  
+[Strict Equalities](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality)     
+[JEST](https://jestjs.io/docs/getting-started)           
+     
 
