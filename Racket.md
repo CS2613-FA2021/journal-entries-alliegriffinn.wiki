@@ -72,9 +72,9 @@ Racket is a multi-paradigm language that supports the following paradigms. It is
 >Reflective  
 
 # Under-the-hood  
-> Racket is based on the scheme dialect of the lisp family which share the distinctive trait of "fully parenthesized prefix notation". This is why racket is written with operator first, than arguments. [source](https://en.wikipedia.org/wiki/Racket_(programming_language)) 
+Racket is based on the scheme dialect of the lisp family which share the distinctive trait of "fully parenthesized prefix notation". This is why racket is written with operator first, than arguments. [source](https://en.wikipedia.org/wiki/Racket_(programming_language)) 
 
-> Modules (Like in C)
+Modules (Like in C)
 
 # Allies Pros and Cons  
 >>- [ ] Item 1       
