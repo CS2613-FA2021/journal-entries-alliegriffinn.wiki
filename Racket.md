@@ -11,7 +11,6 @@
 ```   
 >**MORE ON FUNCTIONS**
 
-
 > All mathematical operations are done in form `(operator num1 num2)`      
 > Racket has built in functions for more complex operators like **expt**, **remainder**, and **quotient**.    
 ```Racket
