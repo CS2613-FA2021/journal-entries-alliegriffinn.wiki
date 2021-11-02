@@ -20,7 +20,8 @@
 ``` 
   
 **Functions** ([source](https://learnxinyminutes.com/docs/racket/))  
-> more on functions.     
+> more on functions.   
+> Lambda functions  
 
 **Math** ([source](https://learnxinyminutes.com/docs/racket/))  
 > All mathematical operations are done in form `(operator num1 num2)`      
