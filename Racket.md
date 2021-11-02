@@ -7,23 +7,22 @@
 
 
 # Syntax & Semantics
->[Source 1](https://learnxinyminutes.com/docs/racket/) and [Source 2](https://docs.racket-lang.org/reference/strings.html) for all basic syntax.  
   
-**Comments**          
+**Comments**  ([source](https://learnxinyminutes.com/docs/racket/))        
 >Single line comments in Racket start with a semicolon &rarr; `;This is a comment`      
 >Multi line comments take `|# //any number of lines |#` form.       
 
-**Keywords**    
+**Keywords**  ([source](https://learnxinyminutes.com/docs/racket/))  
 >Keyword **define** is used to define a variable, a function or a constant
 ```Racket
 (define variableName 10)      
 (define (functionName parameters) (some functionality))
 ``` 
   
-**Functions**
+**Functions** ([source](https://learnxinyminutes.com/docs/racket/))  
 > more on functions.     
 
-**Math**   
+**Math** ([source](https://learnxinyminutes.com/docs/racket/))  
 > All mathematical operations are done in form `(operator num1 num2)`      
 > Racket has built in functions for more complex operators like **expt**, **remainder**, and **quotient**.    
 ```Racket
