@@ -130,7 +130,7 @@ Racket is based on the scheme dialect of the lisp family which share the distinc
 
 Modules (Like in C)
 
-# Allies Pros and Cons  
+# Allie's Pros and Cons  
 >- [ ] Item 1       
 >- [x] Item 2  
 >- [ ] Item 3
