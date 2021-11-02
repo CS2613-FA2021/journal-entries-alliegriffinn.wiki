@@ -1,35 +1,46 @@
+
+***
+Welcome to my journal on the basics of the Racket language. 
+***
+
+
 # Syntax & Semantics
-[Source 1](https://learnxinyminutes.com/docs/racket/) and [Source 2](https://docs.racket-lang.org/reference/strings.html) for all basic syntax.  
-      
+>[Source 1](https://learnxinyminutes.com/docs/racket/) and [Source 2](https://docs.racket-lang.org/reference/strings.html) for all basic syntax.  
+  
+**Comments**          
 >Single line comments in Racket start with a semicolon &rarr; `;This is a comment`      
 >Multi line comments take `|# //any number of lines |#` form.       
 
+**Keywords**    
 >Keyword **define** is used to define a variable, a function or a constant
 ```Racket
 (define variableName 10)      
 (define (functionName parameters) (some functionality))
-```   
->**MORE ON FUNCTIONS**
+``` 
+  
+**Functions**
+> more on functions.     
 
+**Math**   
 > All mathematical operations are done in form `(operator num1 num2)`      
 > Racket has built in functions for more complex operators like **expt**, **remainder**, and **quotient**.    
 ```Racket
 (+ 1 2) ;will return 3  
 (* 10 2) ;will return 20 
-(+ (/ 2 4) 10) ;nested operations - will return (2/4) + 10 = 12
+(+ (/ 4 2) 10) ;nested operations - will return (4/2) + 10 = 12
 ``` 
->Racket supports boolean values with syntax `#t` and `#f`        
->Racket also supports the use of logical operators `and`, `or`, `not`. They are used in similar fashion to mathmatical operators.       
-```Racket
-(define var1 #t)
-(define var2 #f)
-(and var1 var2) ;will return false
-```
 
-   
+
 # Data Structures and Libraries
 
->Strings in Racket are fixed length arrays of characters (like in C!) declared with double quotes.     
+**Number** ([source](https://docs.racket-lang.org/guide/numbers.html))
+     
+
+**Character** ([source](https://docs.racket-lang.org/guide/characters.html))
+     
+
+**String** ([source](https://docs.racket-lang.org/guide/strings.html))    
+>In Racket are fixed length arrays of characters (like in C!) declared with double quotes.     
 >Racket has built in functions for strings. The basics are `string-append`, `string-ref`, `string-length`, `printf`, `substring`.   
 ```Racket
 (define string1 "This is really a character array!")
@@ -40,11 +51,52 @@
 (substring "Hello World" 0 5) ;returns Hello -  upper bound not inclusive. 
 (substring "Hello World" 6) ;returns World - you can also give only the start of the substring and it will return all characters until end. 
 ``` 
+**Boolean** ([source](https://docs.racket-lang.org/guide/booleans.html)) 
+>Racket supports boolean values with syntax `#t` and `#f`        
+>Racket also supports the use of logical operators `and`, `or`, `not`. They are used in similar fashion to mathematical operators.       
+```Racket
+(define var1 #t)
+(define var2 #f)
+(and var1 var2) ;will return false
+```
 
->Structs ([source](https://docs.racket-lang.org/guide/define-struct.html))   
->>#mutable, default Immutable   
+**List** ([source](https://docs.racket-lang.org/guide/pairs.html))  
+>In Racket, a list is a "combination of pairs" that is stored in a liked list structure. Each node in the linked list structure is either null (for an empty list) or has a value node pair. The value is the valeu of the current list element and the node is the next node in the list.   
+>To see if a data structure is a list you can use the `list?` predicate.    
+>To define a list in Racket use syntax: `'(1 2 3 4 5)`.    
+>Lists have a variety of pre-defined functions in the `#lang racket` library. The most important are: `cons`,`first`,`rest`, `map` and `filter`.         
+```Racket
+(define emptyList null) ;emptyList is a list with a null first node
+(define list1 `(1 2 3 4 5)) ;defines a variable with reference to a 5 element list
+(list? list1) ;returns #t
+(first list1) ;returns the first element of list1
+(rest list1) ;returns every element but the first element in list1
+(map functionName list1) ;"loops" through every element of list1 and applies the function to every element
+(cons list1 `(6 7 8)) ;combines list 1 with new list '(6 7 8), cons can be nested to combine multiple lists
 
->**Libraries**  
+;filter example
+(define (under3 x) (> x 3))
+(define list2 '(0 1 2 3 4 5))
+(filter under3 list2) ;returns only elements 0 1 2 of list 2
+```
+
+**Struct** ([source](https://docs.racket-lang.org/guide/define-struct.html))      
+>Structures in Racket are programmer defined data types - similar to C. In Racket, they are defined with the keyword `struct` followed by the structure name and the structure field names. An example definition can be found below.            
+>Structures can be identified as a particular structure type by using the predicate `structName?` followed by what you are looking to check. This will return true if the argument is of the type specified by structName.   
+>To access a field of a struct, you can use the structure name and field name with syntax       
+>`(structname-fieldname structInstance)`.     
+>The structure data type does not automatically enforce any constraints on what kind of data can be placed in the fields of a structure.                
+>Structures in Racket have predefined methods that can copy, update and compare given structures. See: `struct-copy` and `equal?`.              
+```Racket
+(struct person (firstName lastName age)) ;definition of a struct
+(define p1 (person Jane Doe 31)) ;creating an variable instance p1 of the person struct
+(person-age p1) ;returns the value from the age field of p1 - in our case 31
+(define p2 (struct-copy person p1 [firstName lastName 32])) ;this makes a copy of p1 and updates p1's age to 31
+(define p1copy (struct-copy person p1 [firstName lastName age])) 
+(equal? p1 p1copy) ;returns #t
+``` 
+
+**Libraries**  
 > Libraries are imported at the top of racket programs using syntax &rarr; `#lang nameOfLibrary`
 
 >**#lang racket**        
@@ -77,7 +129,7 @@ Racket is based on the scheme dialect of the lisp family which share the distinc
 Modules (Like in C)
 
 # Allies Pros and Cons  
->>- [ ] Item 1       
->>- [x] Item 2  
->>- [ ] Item 3
+>- [ ] Item 1       
+>- [x] Item 2  
+>- [ ] Item 3
   
