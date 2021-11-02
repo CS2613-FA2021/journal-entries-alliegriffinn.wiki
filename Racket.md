@@ -31,6 +31,10 @@
 (+ (/ 4 2) 10) ;nested operations - will return (4/2) + 10 = 12
 ``` 
 
+**Recursion**      
+
+**Looping**        
+ 
 
 # Data Structures and Libraries
 
@@ -38,6 +42,9 @@
      
 
 **Character** ([source](https://docs.racket-lang.org/guide/characters.html))
+
+**Pairs**        
+
      
 
 **String** ([source](https://docs.racket-lang.org/guide/strings.html))    
