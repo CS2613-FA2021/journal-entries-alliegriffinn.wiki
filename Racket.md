@@ -1,6 +1,8 @@
 
 ***
-Welcome to my journal on the basics of the Racket language. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to my journal on the basics of the Racket language. This journal covers Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood and my personal evaluation of Racket. The documentation at [racket-lang.org](https://docs.racket-lang.org/guide) was my main resource for this project but you will find category specific refrences sprinkled throughout the journal. Enjoy! 😄  
+
 ***
 
 
