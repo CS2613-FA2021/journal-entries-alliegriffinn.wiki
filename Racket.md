@@ -168,7 +168,7 @@ Modules (Like in C)
 
 # Allie's Pros and Cons  
 - [x] Good for recursion. 
->Racket is a great language to use to practice recursion. Most tasks I have seen require recursion. I think that students often struggle with this concept, therefore programming in Racket could given them more hands on experience with it. Often in other languages we use dummy problems to illustrate recursion (even though iteration could be used) - Racket is a good alternative to this.   
+>Racket is a great language to use to practice recursion. Most Racket tasks I have seen require recursion. I think that students often struggle with this concept and I believe programming in Racket would give them more hands on experience. Often in other languages we use dummy problems to illustrate recursion (even though iteration could be used) - Racket is a good alternative to this.   
        
 - [x] Item 2  
 
