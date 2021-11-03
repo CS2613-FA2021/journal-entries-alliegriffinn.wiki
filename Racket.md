@@ -39,8 +39,15 @@
 
 
 **Looping**  ([source](https://docs.racket-lang.org/guide/for.html))      
->Racket supports looping over sequences, like lists and strings. This allows you to do some operation over every element of the sequence. There are several types of for loops in Racket including: `(for ([id sequence-expr]...))` and `(for/list....)`. You can combine these with predefined constructors to make more variations.    
->While you can loop  ni 
+>Racket supports looping over sequences, like lists and strings. This allows you to do some operation over every element of the sequence. There are several types of for loops in Racket including: `(for ([id sequence-expr]...))` and `(for/list....)`. You can combine these with predefined constructors to make more variations.  
+>More on constructors can be found [here](https://docs.racket-lang.org/guide/for.html).      
+>While you can loop in Racket, _**you can use recursion to accomplish the same tasks but with more control, as iteration is just a special case of recursion**_.  
+```Racket
+(for ([i list])
+  (display i)) ;will display each element of sequence - _like a for-in in python_
+(for/list ([i list/string])
+  (/ i 2)) ;will divide each element in the sequence by 2
+```
 
 # Data Structures and Libraries
 
@@ -160,7 +167,10 @@ Racket is based on the scheme dialect of the lisp family which share the distinc
 Modules (Like in C)
 
 # Allie's Pros and Cons  
->- [ ] Item 1       
->- [x] Item 2  
->- [ ] Item 3
+- [x] Good for recursion. 
+>Racket is a great language to use to practice recursion. Most tasks I have seen require recursion. I think that students often struggle with this concept, therefore programming in Racket could given them more hands on experience with it. Often in other languages we use dummy problems to illustrate recursion (even though iteration could be used) - Racket is a good alternative to this.   
+       
+- [x] Item 2  
+
+- [ ] Item 3
   
