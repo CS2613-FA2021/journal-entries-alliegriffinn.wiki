@@ -18,6 +18,8 @@
 (define variableName 10)      
 (define (functionName parameters) (some functionality))
 ``` 
+>Keyword **list** can be used to define a list**.
+>      
   
 **Functions** ([source](https://learnxinyminutes.com/docs/racket/))  
 > more on functions.   
@@ -34,8 +36,11 @@
 
 **Recursion**      
 
-**Looping**        
- 
+
+
+**Looping**  ([source](https://docs.racket-lang.org/guide/for.html))      
+>Racket supports looping over sequences, like lists and strings. This allows you to do some operation over every element of the sequence. There are several types of for loops in Racket including: `(for ([id sequence-expr]...))` and `(for/list....)`. You can combine these with predefined constructors to make more variations.    
+>While you can loop  ni 
 
 # Data Structures and Libraries
 
@@ -58,7 +63,12 @@
 >Operator `char->integer` or `integer->char` converts a char to a number and vice versa.   
 
 **Pairs**     
- 
+>Pairs are exactly what you would think. They are two arbitrary values joined together by the `cons` operator. Pairs are printed in list form `'()` with a dot between them. They are the building blocks for lists.    
+```Racket
+(cons "apple" "banana") ;'(apple . banana)
+(pair? (cons 2 10)) ;#t
+```
+
 
 **String** ([source](https://docs.racket-lang.org/guide/strings.html))    
 >In Racket are fixed length arrays of characters (like in C!) declared with double quotes.     
