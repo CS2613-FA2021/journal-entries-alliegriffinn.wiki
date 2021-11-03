@@ -1,7 +1,7 @@
 
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to my journal on the basics of the Racket language. This journal covers Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood and my personal evaluation of Racket. The documentation at [racket-lang.org](https://docs.racket-lang.org/guide) was my main resource for this project but you will find category specific refrences sprinkled throughout the journal. Enjoy! 😄  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to my journal on the basics of the Racket language. This journal covers Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood and my personal evaluation of Racket. The documentation at [racket-lang.org](https://docs.racket-lang.org/guide) was my main resource for this project but you will find category specific references sprinkled throughout the journal. Enjoy! 😄  
 
 ***
 
@@ -40,13 +40,25 @@
 # Data Structures and Libraries
 
 **Number** ([source](https://docs.racket-lang.org/guide/numbers.html))
-     
+>Racket numbers fall into two categories - exact and inexact.    
+>Exact numbers are numbers that are positive or negative integers of any size, a rational fraction, or a complex number with a non-zero imaginary part.      
+>Inexact numbers are IEEE floating-point numbers, including imaginary numbers, and infinities.     
+> You can specify what base you are using with the prefixes #b (binary), #o (octal), and #x(hexadecimal).      
+> Predicates `integer?`, `rational?`, `real?` and `complex?` can be used to identify a numbers category.           
+```Racket
+0.5 ;inexact
+1/2 ;exact
+#x03FF ;hexadecimal number
+```     
 
-**Character** ([source](https://docs.racket-lang.org/guide/characters.html))
+**Character** ([source](https://docs.racket-lang.org/guide/characters.html))  
+>Characters are represented in Racket by unicode scalar values.   
+>To define a 'printable' character in Racket you write `#\G` to define an unprintable character you write `#\u<scalar value>`.    
+>Special characters space and newline have their own printing format: `#\space` and `#\newline`.   
+>Operator `char->integer` or `integer->char` converts a char to a number and vice versa.   
 
-**Pairs**        
-
-     
+**Pairs**     
+ 
 
 **String** ([source](https://docs.racket-lang.org/guide/strings.html))    
 >In Racket are fixed length arrays of characters (like in C!) declared with double quotes.     
