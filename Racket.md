@@ -167,10 +167,5 @@ Racket is based on the scheme dialect of the lisp family which share the distinc
 Modules (Like in C)
 
 # Allie's Pros and Cons  
-- [x] Good for recursion. 
->Racket is a great language to use to practice recursion. Most Racket tasks I have seen require recursion. I think that students often struggle with this concept and I believe programming in Racket would give them more hands on experience. Often in other languages we use dummy problems to illustrate recursion (even though iteration could be used) - Racket is a good alternative to this.   
-       
-- [ ] Item 2  
 
-- [ ] Item 3
   
