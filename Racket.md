@@ -166,6 +166,11 @@ Racket is based on the scheme dialect of the lisp family which share the distinc
 
 Modules (Like in C)
 
-# Allie's Pros and Cons  
+# Allie's Pros and Cons 
+| Pro's                                                                        	| Con's                                          	|
+|------------------------------------------------------------------------------	|------------------------------------------------	|
+| Great official documentation                                                 	| Unfamiliar Syntax                              	|
+| Quite different than other languages I know - <br>therefore very interesting 	| Lack of resources outside of <br>documentation 	|
+| Helpful to understand the concept of recursion                               	|                                                	| 
 
   
