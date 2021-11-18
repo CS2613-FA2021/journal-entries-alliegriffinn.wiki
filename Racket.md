@@ -1,7 +1,7 @@
 
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to my journal on the basics of the Racket language. This journal covers Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood and my personal evaluation of Racket. The documentation at [racket-lang.org](https://docs.racket-lang.org/guide) was my main resource for this project but you will find category specific references sprinkled throughout the journal. Enjoy! 😄  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to my journal on the basics of the Racket language. This journal covers Syntax & Semantics, Data Structures & Libraries, Supported Paradigms, Under-the-Hood and my personal evaluation of Racket. The documentation at [racket-lang.org](https://docs.racket-lang.org/guide) was my main resource for this project but you will direct links to the documentation sprinkled throughout the journal. Enjoy! 😄  
 
 ***
 
@@ -18,12 +18,15 @@
 (define variableName 10)      
 (define (functionName parameters) (some functionality))
 ``` 
->Keyword **list** can be used to define a list**.
->      
   
-**Functions** ([source](https://learnxinyminutes.com/docs/racket/))  
-> more on functions.   
-> Lambda functions  
+**Functions** ([source](https://learnxinyminutes.com/docs/racket/))    
+> Other than the **define** keyword, you can also create a function with the keyword **lambda** or the unicode character **λ**.     
+> To call a lambda function you just have to put it in parenthesis.       
+> Racket allows users to create functions that accept different sets of parameters, with different executions for each parameter set. This is done using **case-lambda** then listing any number of parameters accepted and functionality.     
+```Racket
+(lambda () "Hello World")
+((lambda () "Hello World")) ;will print Hello World
+```
 
 **Math** ([source](https://learnxinyminutes.com/docs/racket/))  
 > All mathematical operations are done in form `(operator num1 num2)`      
@@ -34,8 +37,24 @@
 (+ (/ 4 2) 10) ;nested operations - will return (4/2) + 10 = 12
 ``` 
 
-**Recursion**      
+**Recursion** ([source](https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html))   
+> In general, recursion in Racket takes on a general form - with an outer function that calls a local inner function that then calls itself repeatedly. The recursion is stopped at some base case - like in any language.          
+> Tail Recursion is used Racket to limit the space used by a recursive set of functions. "In a tail-recur­sive func­tion, the return value doesn’t depend on the current argu­ments—just the result of the next call to the func­tion"([source](https://beautifulracket.com/explainer/recursion.html)). When a tail call is seen in Racket, the previous value on the stack is discarded and replaced with the new tail value.         
+> Below is an example of recursion from the assignment, that also displays tail recursion. 
 
+```Racket
+;for divisors
+;create list n, takes upper list bound
+;returns a list of number from 2 to upper bound
+(define (createList n) ;outer function
+  (define (list-mapper start n) ;inner local function
+    (cond [(= start (+ n 1)) null] ;base case
+          [else list(cons start (list-mapper (+ start 1) n))] ;general case
+          )
+    )
+  (list-mapper 2 n) ;initial call to local function
+)
+```
 
 
 **Looping**  ([source](https://docs.racket-lang.org/guide/for.html))      
@@ -101,7 +120,8 @@
 **List** ([source](https://docs.racket-lang.org/guide/pairs.html))  
 >In Racket, a list is a "combination of pairs" that is stored in a liked list structure. Each node in the linked list structure is either null (for an empty list) or has a value node pair. The value is the valeu of the current list element and the node is the next node in the list.   
 >To see if a data structure is a list you can use the `list?` predicate.    
->To define a list in Racket use syntax: `'(1 2 3 4 5)`.    
+>To define a list in Racket use syntax: `'(1 2 3 4 5)`.  
+>The built in lists in Racket are a defining feature of the language.         
 >Lists have a variety of pre-defined functions in the `#lang racket` library. The most important are: `cons`,`first`,`rest`, `map` and `filter`.         
 ```Racket
 (define emptyList null) ;emptyList is a list with a null first node
@@ -162,15 +182,25 @@ Racket is a multi-paradigm language that supports the following paradigms. It is
 >Reflective  
 
 # Under-the-hood  
-Racket is based on the scheme dialect of the lisp family which share the distinctive trait of "fully parenthesized prefix notation". This is why racket is written with operator first, than arguments. [source](https://en.wikipedia.org/wiki/Racket_(programming_language)) 
 
-Modules (Like in C)
+Racket is based on the scheme dialect of the lisp family which share the distinctive trait of "fully parenthesized prefix notation". This is why racket is written operator first then arguments ([source](https://en.wikipedia.org/wiki/Racket_(programming_language))). While Racket is derived from Scheme, it has also influenced a number of languages including Rust.   
+
+Like in C, Racket has functionality for programmer defined modules. These modules generally exist in their own file and can be very beneficial for abstraction of code. A modules may contain a number of things, but everything in the module should be related based on functionality or purpose. Using modules in Racket - like in any other language - reduces cognitive load on the programmer. In the module source file include `(provide nameOfFunction)` to export specific functions. This will allow you to use these functions in another file. 
+
+Dr.Racket (the IDE for Racket) provides the option to increase and decrease the available memory for the program. In Dr.Racket this is under _Racket>Limit Memory_. This functionality could be useful when working under real (or fake) time/memory constraints.  
+
+Racket compiles code in two stages. First **the code is compiled into internal bytecode**. In different versions of Racket the bytecode may or may not be portable (you may not be able to run compiled bytecode on a diffrent OS). In the BC implementation of Racket, the bytecode is portable an is **further compiled using a Just-in-Time compiler**. Like we saw in JavaScript, this means that code is only compiled as it is used. This greatly increases the performance of BC Racket. ([source](https://docs.racket-lang.org/guide/performance.html?q=compiler#%28part._.J.I.T%29))
+
 
 # Allie's Pros and Cons 
+
 | Pro's                                                                        	| Con's                                          	|
 |------------------------------------------------------------------------------	|------------------------------------------------	|
 | Great official documentation                                                 	| Unfamiliar Syntax                              	|
 | Quite different than other languages I know - <br>therefore very interesting 	| Lack of resources outside of <br>documentation 	|
 | Helpful to understand the concept of recursion                               	|                                                	| 
 
-  
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overall **I really enjoyed learning Racket** and completing this block's assignment. Racket is part of the Lisp/Scheme family, a family of languages I do not have any previous experience with. This made the learning experience new and exciting; I think many students may have a similar experience. I was very pleased to read through the Racket documentation. It is extremely well written and very comprehensive. It has navigation controls and search functionality which make finding the information you are looking for simple. This could be because of its use in academia, as it is made for beginner programmers to understand. Besides the official documentation, I did struggle to find other Racket learning resources. Languages like Java, C and Python have many more forums dedicated to them, where you can type in pretty much any question and get an immediate answer. This is certainly not the case for Racket. Lastly, I found that Recursion in the context of Racket was very easy to understand. I could certainly see the benefit of supplementing students knowledge of recursion with Racket. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I would recommend that programmers looking to expand their knowledge of popular languages look into Racket. This language may be unique to students and has lots to offer. 
