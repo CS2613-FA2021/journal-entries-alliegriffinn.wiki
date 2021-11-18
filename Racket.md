@@ -174,11 +174,11 @@
 # Supported Paradigms 
 Racket is a multi-paradigm language that supports the following paradigms:
        
-**Functional**      
->.     
+**Functional** ([source](https://beautifulracket.com/funstacker/recap.html))     
+>As seen earlier in the journal, self-contained functions can be created and used in Racket. This means that Racket is a functional programming language. Functions in Racket can take input values and return output - further satisfying the functional programming paradigm.      
     
 **Imperative** 
->.   
+>.      
         
 **Logic**   
 >.     
