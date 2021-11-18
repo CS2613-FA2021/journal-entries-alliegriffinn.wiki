@@ -172,14 +172,29 @@
 
 
 # Supported Paradigms 
-Racket is a multi-paradigm language that supports the following paradigms.       
+Racket is a multi-paradigm language that supports the following paradigms:
+       
 **Functional**      
-**Imperative**      
+>.     
+    
+**Imperative** 
+>.   
+        
 **Logic**   
-**Meta**      
-**Modular**   
-**Object Oriented**    
+>.     
+   
+**Meta**
+>.     
+          
+**Modular**
+>.       
+    
+**Object Oriented** 
+>.    
+   
 **Reflective**  
+>.     
+
 
 # Under-the-hood  
 
