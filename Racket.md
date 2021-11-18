@@ -233,7 +233,7 @@ Racket is a multi-paradigm language that supports the following paradigms:
 
 # Allie's Pros and Cons 
 
-| Pro's                                                                        	| Con's                                          	|
+| Pro's  👍🏻                                                                       	| Con's  👎🏻                                         	|
 |------------------------------------------------------------------------------	|------------------------------------------------	|
 | Great official documentation                                                 	| Unfamiliar Syntax                              	|
 | Quite different than other languages I know - <br>therefore very interesting 	| Lack of resources outside of official documentation 	|
