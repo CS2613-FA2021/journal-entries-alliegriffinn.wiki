@@ -178,23 +178,44 @@ Racket is a multi-paradigm language that supports the following paradigms:
 >As seen earlier in the journal, self-contained functions can be created and used in Racket. This means that Racket is a functional programming language. Functions in Racket can take input values and return output - further satisfying the functional programming paradigm.      
     
 **Imperative** 
->.      
+> Typed Racket supports imperative programming with mutable state. Examples of mutable data include mutable vectors and mutable structures. There are conventions that signify mutable data in racket - mainly `variableName!`. Sequencing is often found in conjunction with imperative programming using the structure `(begin exp1 exp2 ... expn)`. I found that this is generally beyond the scope of this course - but more information can be found [here](http://people.cs.uchicago.edu/~adamshaw/cmsc15100-2017/typed-racket-guide/part-11.html).      
         
 **Logic**   
->.     
+> Racket offers the `racklog` library to embed logic style programming into traditional Racket programs. This library allows the user to use Prolog keywords and syntax. The manual `Racklog: Prolog-Style Logic Programming` offers a great introduction to logical programming using Racket for programmers who are familiar with both Racket and Prolog.         
+> The simplest functionalities of `racklog` are goals and predicates. Below is an example of `racklog` goal from the afore mentioned manual ([source](https://docs.racket-lang.org/racklog/simple.html)).        
+```Racket
+(require racklog)
+;simplest goals
+%true
+%fail
+;use of goals
+(%which () %true) 
+```     
    
 **Meta**
->.     
-          
-**Modular**
->.       
+> Racket offers `syntax` and `syntax-parse` classes to write meta-style macros. On the official Racket webpage there is a manual dedicated to only meta-style programming - found [here](https://docs.racket-lang.org/syntax/stxparse-intro.html). As a taste for what meta programming is here is a the general syntax for a syntax macro.
+```Racket 
+(mylet ([var-id rhs-expr] ...) body ...+)
+(mylet loop-id ([var-id rhs-expr] ...) body ...+)
+```
+       
+**Modular** ([source1](https://docs.racket-lang.org/guide/modules.html), [source2](https://beautifulracket.com/explainer/modules.html))
+> This style of programming makes use of standard and programmer defined modules to abstract code and increase readability. For more on how to define modules in Racket see the Under-the-Hood section. You will find lots of similarities between modules in Racket, JavaScript, and C.           
     
-**Object Oriented** 
->.    
-   
-**Reflective**  
->.     
-
+**Object Oriented** ([source - Classes and Objects](https://docs.racket-lang.org/reference/mzlib_class.html))
+> **Racket allows OOP very similarly to OOP in Java**. Class functionality is not included in racket lang - therefore you must include ` (require racket/class)`. A class in Racket is a collection of fields, methods and initializations. An object binds to a collection of fields - as dictated by the class description.     
+> Inheritance exists in Racket - as a class can be derived in terms of another `superclass`. Along with this, a programmer can also override methods from a parent class.
+> **As in Java**, a programmer can also define an interface to be used by a class or some set of classes.   
+```Racket 
+(require racket/class)
+;simple example of a book class
+(define book-class%  
+  (class object%
+    (field (pages 5))
+    (define/public (letters)
+      (* pages 500))
+    (super-new)))
+```   
 
 # Under-the-hood  
 
@@ -219,6 +240,6 @@ Racket is a multi-paradigm language that supports the following paradigms:
 | Helpful to understand the concept of recursion                               	|                                                	| 
 
  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overall **I really enjoyed learning Racket** and completing this block's assignment. Racket is part of the Lisp/Scheme family, a family of languages I do not have any previous experience with. This made the learning experience new and exciting; I think many students may have a similar experience. I was very pleased to read through the Racket documentation. It is extremely well written and very comprehensive. It has navigation controls and search functionality which make finding the information you are looking for simple. This could be because of its use in academia, as it is made for beginner programmers to understand. Besides the official documentation, I did struggle to find other Racket learning resources. Languages like Java, C and Python have many more forums dedicated to them, where you can type in pretty much any question and get an immediate answer. This is certainly not the case for Racket. Lastly, I found that Recursion in the context of Racket was very easy to understand. I could certainly see the benefit of supplementing students knowledge of recursion with Racket. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Overall **I really enjoyed learning Racket** and completing this block's assignment. Racket is part of the Lisp/Scheme family, a family of languages I do not have any previous experience with. This made the learning experience new and exciting; I think many students may have a similar experience. I was very pleased to read through the Racket documentation. It is extremely well written and very comprehensive. It has navigation controls and search functionality which make finding the information you are looking for simple. This could be because of its use in academia, as it is made for beginner programmers to understand. Besides the official documentation, I did struggle to find other Racket learning resources. Languages like Java, C and Python have many more forums dedicated to them, where you can type in pretty much any question and get an immediate answer. This is certainly not the case for Racket. Lastly, I found that Recursion in the context of Racket was very easy to understand. I could certainly see the benefit of supplementing students knowledge of recursion with Racket. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I would recommend that programmers looking to expand their knowledge of popular languages look into Racket. This language may be unique to students and has lots to offer. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I would recommend that programmers looking to expand their knowledge of popular languages look into Racket. This language may be unique to students and has lots to offer. 
