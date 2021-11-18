@@ -172,24 +172,27 @@
 
 
 # Supported Paradigms 
-Racket is a multi-paradigm language that supports the following paradigms. It is most 
->Functional      
->Imperative       
->Logic   
->Meta      
->Modular   
->Object Oriented    
->Reflective  
+Racket is a multi-paradigm language that supports the following paradigms.       
+**Functional**      
+**Imperative**      
+**Logic**   
+**Meta**      
+**Modular**   
+**Object Oriented**    
+**Reflective**  
 
 # Under-the-hood  
 
-Racket is based on the scheme dialect of the lisp family which share the distinctive trait of "fully parenthesized prefix notation". This is why racket is written operator first then arguments ([source](https://en.wikipedia.org/wiki/Racket_(programming_language))). While Racket is derived from Scheme, it has also influenced a number of languages including Rust.   
+* Racket is based on the scheme dialect of the lisp family which share the distinctive trait of "fully parenthesized prefix notation". This is why racket is written operator first then arguments ([source](https://en.wikipedia.org/wiki/Racket_(programming_language))). While Racket is derived from Scheme, it has also influenced a number of languages including Rust.   
 
-Like in C, Racket has functionality for programmer defined modules. These modules generally exist in their own file and can be very beneficial for abstraction of code. A modules may contain a number of things, but everything in the module should be related based on functionality or purpose. Using modules in Racket - like in any other language - reduces cognitive load on the programmer. In the module source file include `(provide nameOfFunction)` to export specific functions. This will allow you to use these functions in another file. 
+* Like in C, Racket has functionality for programmer defined modules. These modules generally exist in their own file and can be very beneficial for abstraction of code. A modules may contain a number of things, but everything in the module should be related based on functionality or purpose. Using modules in Racket - like in any other language - reduces cognitive load on the programmer. In the module source file include `(provide nameOfFunction)` to export specific functions. This will allow you to use these functions in another file. 
 
-Dr.Racket (the IDE for Racket) provides the option to increase and decrease the available memory for the program. In Dr.Racket this is under _Racket>Limit Memory_. This functionality could be useful when working under real (or fake) time/memory constraints.  
+* Dr.Racket (the IDE for Racket) provides the option to increase and decrease the available memory for the program. In Dr.Racket this is under _Racket>Limit Memory_. This functionality could be useful when working under real (or fake) time/memory constraints.    
 
-Racket compiles code in two stages. First **the code is compiled into internal bytecode**. In different versions of Racket the bytecode may or may not be portable (you may not be able to run compiled bytecode on a diffrent OS). In the BC implementation of Racket, the bytecode is portable an is **further compiled using a Just-in-Time compiler**. Like we saw in JavaScript, this means that code is only compiled as it is used. This greatly increases the performance of BC Racket. ([source](https://docs.racket-lang.org/guide/performance.html?q=compiler#%28part._.J.I.T%29))
+
+* Racket compiles code in two stages. First **the code is compiled into internal bytecode**. In different versions of Racket the bytecode may or may not be portable (you may not be able to run compiled bytecode on a diffrent OS). In the BC implementation of Racket, the bytecode is portable an is **further compiled using a Just-in-Time compiler**. Like we saw in JavaScript, this means that code is only compiled as it is used. This greatly increases the performance of BC Racket ([source](https://docs.racket-lang.org/guide/performance.html?q=compiler#%28part._.J.I.T%29)).         
+
+* Racket has built in functionality to create executables under `gracket`. Gracket makes small changes to the existing Racket code so that it can be displayed as a stand-alone GUI application. The application may run in different modes - depending on command line arguments ([source](https://docs.racket-lang.org/guide/racket.html?q=compiler)). 
 
 
 # Allie's Pros and Cons 
@@ -197,7 +200,7 @@ Racket compiles code in two stages. First **the code is compiled into internal b
 | Pro's                                                                        	| Con's                                          	|
 |------------------------------------------------------------------------------	|------------------------------------------------	|
 | Great official documentation                                                 	| Unfamiliar Syntax                              	|
-| Quite different than other languages I know - <br>therefore very interesting 	| Lack of resources outside of <br>documentation 	|
+| Quite different than other languages I know - <br>therefore very interesting 	| Lack of resources outside of official documentation 	|
 | Helpful to understand the concept of recursion                               	|                                                	| 
 
  
