@@ -236,7 +236,7 @@ Racket is a multi-paradigm language that supports the following paradigms:
 | Pro's  👍🏻                                                                       	| Con's  👎🏻                                         	|
 |------------------------------------------------------------------------------	|------------------------------------------------	|
 | Great official documentation                                                 	| Unfamiliar Syntax                              	|
-| Quite different than other languages I know - <br>therefore very interesting 	| Lack of programmer forums  	|
+| Quite different than other languages I know - <br>therefore very interesting 	| Lack of forums for programmers 	|
 | Helpful to understand the concept of recursion                               	|                                                	| 
 
  
