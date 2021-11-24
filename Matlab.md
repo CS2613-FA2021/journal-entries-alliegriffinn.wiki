@@ -1,6 +1,10 @@
 # Syntax & Semantics
 
+comments -> %.    
+Plotting -> plot(), legend(), xlabel, ylabel, ect
+
 # Data Structures and Libraries
+Vectors, Matrixes. 
 
 # Supported Paradigms
  
