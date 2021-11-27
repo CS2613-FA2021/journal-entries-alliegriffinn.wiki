@@ -33,7 +33,7 @@ released in 1984.
 pros -> good for engineers & scientists, good for models and graphs, analysis of data.   
 cons -> expensive, not open source, takes up a lot of space, Specific IDE.     
 
-# Allies Pros and Cons
+# Allie's Pros and Cons
 | Pro's  👍🏻                                                                   	| Con's      👎🏻                                     	|
 |------------------------------------------------------------------------------	|------------------------------------------------	|
 | Great interactive documentation                                             	| Proprietary                            	|
