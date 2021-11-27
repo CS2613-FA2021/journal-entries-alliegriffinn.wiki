@@ -6,6 +6,6 @@
 
 ## [Racket 🏸](https://github.com/CS2613-FA2021/journal-entries-alliegriffinn/wiki/Racket)
 
-## [Matlab](https://github.com/CS2613-FA2021/journal-entries-alliegriffinn/wiki/Matlab)
+## [Matlab 🍏 ](https://github.com/CS2613-FA2021/journal-entries-alliegriffinn/wiki/Matlab)
 
 
