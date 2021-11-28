@@ -6,6 +6,7 @@
 
 # Syntax & Semantics
 
+scripts vs functions -> https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html.     
 comments -> %. or %{ %} 
 semicolons suppress output     
 Plotting -> plot(), legend(), xlabel, ylabel, ect
@@ -98,15 +99,59 @@ T=5×6 table
 
 meanAge = mean(T.age); %returns the mean age from the age column
 ```
-Libraries ()
-   
+Libraries ([source](https://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html) & [source](https://www.mathworks.com/help/simulink/libraries.html#:~:text=A%20block%20library%20is%20a,from%20the%20Simulink%20Library%20Browser.))  
+>When installing matlab, you hav the choice to install a variety of libraries (packages) that all contain different functions, variables, and classes. This is probably the easiest way to get all functionality into your development environment - but matlab also supports `import` statements. Import statements follow the syntax - `import PackageName.ClassName`.   
+>Interestingly, matlab allows programmers to import libraries from other languages and use their functionality in programs. For example, a matlab user could choose to import the Java Currency class. 
+```Matlab
+import java.util.Currency % can now use currency methods and constants in your script
+methods Currency %will list all available methods in the currency class
+```
+>To use lines of code from a different file in your matlab script, you must ensure that the code is in a file with the extension `.m`, that the .m file you want to use in in yoru working directory, and that you include the name of the .m file in your executing program. 
 
 # Supported Paradigms
-Functional      
-Imperative   
-Procedural  
-Object-Oriented       
+Matlab is a multi-paradigm language that supports the following 4 paradigms:     
 
+Functional ([source](https://www.mathworks.com/matlabcentral/fileexchange/39735-functional-programming-constructs?s_tid=srchtitle))    
+> Matlab allows for functional programming by facilitating function files and anonymous functions. This functions are self contained and can accept input variables to produce an output. Below is an example of an anonymous function. 
+```Matlab  
+min_and_mean = @(x) [min(x), mean(x)];
+min_and_mean([3 4 1 6 2])
+%{
+ans = 
+1 3.2
+%}   
+```  
+Imperative ([source](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html))
+>Imperative programming is a paradigm that uses statements to change a programs state. **A subset of this is procedural programming** - as seen below. See the short example below to illustrate imperative programming in matlab. 
+```Matlab
+y = sin(x)/x; %defines a procedure for computing y given x
+```  
+
+Procedural ([source](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html))
+>As in any language that supports procedural programming, matlab supports representing data as individual variables or fields in a structure and then calling a series of functions passing in the data, until you eventually achieve the desired state. In the source linked above, mathworks proposes using OOP in matlab (described below) instead of procedural programming. They state that OOP reduces redundancy and better manages internal state of the data. _Procedural programming still has a place in smaller less complex programs - but every programmer should consider OOP for their complex projects_.          
+
+Object-Oriented ([source](https://www.mathworks.com/products/matlab/object-oriented-programming.html) & [source](https://www.mathworks.com/company/newsletters/articles/introduction-to-object-oriented-programming-in-matlab.html))   
+>Matlab allows you to define classes (that work as objects) _very similarly to the way it allows you to define structs_. The classes are a combination of variables and functions defined in a their own file that can imported and reused in different scripts. Similarly to Java, matlab allows you alter the permissions to certain data with keywords like `private`, `protected` and `public`. Below is a simple example of a class file that could be used to implement OOP with matlab.   
+```Matlab
+%in person.m file
+classdef person
+  properties(Constant)
+    species = homosapien;
+  end
+  properties
+     firstname
+     lastname
+     age
+     gender
+  end
+end
+
+%in main
+p = person;
+class(p); %prints person
+p %prints all properties of a person object
+p.age = 100; %sets a field of an object
+``` 
  
 # Under-the-hood
 * Matlab was first released in 1984. ([source](https://en.wikipedia.org/wiki/MATLAB))     
