@@ -6,11 +6,14 @@
 
 # Syntax & Semantics
 
-comments -> %. 
+comments -> %. or %{ %} 
 semicolons suppress output     
 Plotting -> plot(), legend(), xlabel, ylabel, ect
 
 # Data Structures and Libraries
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Matlab has a large variety of data types and structures with great built-in functionality. Below are some data structures that I think are particularly helpful for novice programmers. 
+
+
 Numeric Types ([source](https://www.mathworks.com/help/matlab/numeric-types.html))  
 > Matlab has numeric types for signed and unsigned integers and floating point numbers. The default numeric type in matlab is double precision floating point - but you can specific to save numbers in a different format. Single precision floating point and integers take up less space then the default double precision.   
 
@@ -38,25 +41,80 @@ Characters and Strings ([source](https://www.mathworks.com/help/matlab/character
 str1 = "Allie Griffin"; %this is a string
 str2 = ["Allie", "Griffin"]; %string array 
 charArr1 = 'Hello World!!'; %this is a character vector
-fullName = join(str2); %now = "Allie Griffin"
 pattern1 = "Gri"; 
+
+fullName = join(str2); %now = "Allie Griffin"
 ans = contains(str2, pattern1); %Will return a logical array [0, 1]
 ans = strcmp(str1, fullName); %returns logical array [1]
+
 path = "/desktop/CS2613/As4";
 folders = split(path, "/"); %will return an array containing each folder as an element
 ```
-Dates and Times ([source](https://www.mathworks.com/help/matlab/date-and-time-operations.html))          
+Datetime ([source](https://www.mathworks.com/help/matlab/date-and-time-operations.html))     
+>Matlab supports datetime data types that represent a point in time. You can specify "now" by using the `datetime` function. There is a large list of possible inputs for for the datetime function that allow you to specify a variety of things (as seen below). Matlab has lots of built-in functionality for datetime data types including splitting datetime data types (by date or time) and converting to other data types. Below is a small look into datetime functionality. There is much more information [here](https://www.mathworks.com/help/matlab/date-and-time-operations.html).  
+```Matlab
+t = datetime('yesterday','TimeZone','local','Format','d-MMM-y HH:mm:ss Z'); %t = 1-Sep-2021 10:20:52 -0400
+t1 = datetime; %right now 
 
-Arrays ([source](https://www.mathworks.com/help/matlab/categorical-arrays.html))            
+yearData = year(t); %gets only the year from datetime data, similar functionality for day, hour, minute, second ect. 
+stringDate = string(t1); %returns string type
+```    
 
-Tables ([source](https://www.mathworks.com/help/matlab/tables.html))         
+Structures ([source](https://www.mathworks.com/help/matlab/structures.html))  
+>Like in other programming languages we have seen (Racket in this course and C in other courses) matlab allows for programmer defined structures. Structures are easy to define in matlab using either the keyword `struct` or dot notation. There is some built in functionality to manipulate structures like `getfield`, `setfield` and `isstruct`. Below is some sample functionality of structures. These are great tools to use for abstracting your code and reducing cognitive load. 
+```Matlab
+person.firstname = "Allie"; %one definition of a structure
+person.lastname = "Griffin; 
+person.age = 99; 
+ageVar = getfield(person, age); %ageVar = 99
 
-Structures ([source](https://www.mathworks.com/help/matlab/structures.html))         
+person1 = struct(fn, "Joe", ln, "Mama", age, 32); %now there is a person structure with 3 fields
+person1.age = 33; %now person has a new value for its age field 
+isstruct(person) %prints 1 (true)
+```  
+
+Tables ([source](https://www.mathworks.com/help/matlab/tables.html))   
+>Tables in matlab hold column-oriented data. You can use the `table` keyword to combine arrays and you can access table data similarly to how you access structures - with `table.columnName` syntax. Below is an example taken directly from [mathworks](https://www.mathworks.com/help/matlab/ref/table.html) that illustrates the benefits of tables in matlab. 
+```Matlab
+LastName = {'Sanchez';'Johnson';'Li';'Diaz';'Brown'};
+Age = [38;43;38;40;49];
+Smoker = logical([1;0;1;0;1]);
+Height = [71;69;64;67;64];
+Weight = [176;163;131;133;119];
+BloodPressure = [124 93; 109 77; 125 83; 117 75; 122 80];
+T = table(LastName,Age,Smoker,Height,Weight,BloodPressure)
+
+%{
+T=5×6 table
+     LastName      Age    Smoker    Height    Weight    BloodPressure
+    ___________    ___    ______    ______    ______    _____________
+
+    {'Sanchez'}    38     true        71       176       124     93  
+    {'Johnson'}    43     false       69       163       109     77  
+    {'Li'     }    38     true        64       131       125     83  
+    {'Diaz'   }    40     false       67       133       117     75  
+    {'Brown'  }    49     true        64       119       122     80  
+%}
+
+meanAge = mean(T.age); %returns the mean age from the age column
+```
+Libraries ()
+   
 
 # Supported Paradigms
+Functional      
+Imperative   
+Procedural  
+Object-Oriented       
+
  
 # Under-the-hood
-* released in 1984.       
+* Matlab was first released in 1984. ([source](https://en.wikipedia.org/wiki/MATLAB))     
+* Interpreted language ([source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html))     
+* Matlab environment features ([source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html#matlab-features))   
+* Bullet 4.      
+* Bullet 5.   
+         
    
 
 # Allie's Pros and Cons
