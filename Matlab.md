@@ -7,7 +7,7 @@
 # Syntax & Semantics
 
 comments -> %. 
-semicolons.        
+semicolons suppress output     
 Plotting -> plot(), legend(), xlabel, ylabel, ect
 
 # Data Structures and Libraries
@@ -32,8 +32,19 @@ xInt = int16(x); %This rounds x to the nearest integer, giving xInt = 66.
 xIntFix = int16(fix(x)); % xIntFix = 65
 ```    
 
-Characters and Strings ([source](https://www.mathworks.com/help/matlab/characters-and-strings.html))        
-
+Characters and Strings ([source](https://www.mathworks.com/help/matlab/characters-and-strings.html))       
+>Matlab has the ability to store text as either a character vector (single quotes) or string array (double quotes). String arrays have a large variety of built in functionality that allows you to create, concatenate, replace, pattern match, compare and split strings. To highlight a few important functionalities I have included a demo of the functions `join`, `contains`, `strcmp` and `split`. 
+```Matlab
+str1 = "Allie Griffin"; %this is a string
+str2 = ["Allie", "Griffin"]; %string array 
+charArr1 = 'Hello World!!'; %this is a character vector
+fullName = join(str2); %now = "Allie Griffin"
+pattern1 = "Gri"; 
+ans = contains(str2, pattern1); %Will return a logical array [0, 1]
+ans = strcmp(str1, fullName); %returns logical array [1]
+path = "/desktop/CS2613/As4";
+folders = split(path, "/"); %will return an array containing each folder as an element
+```
 Dates and Times ([source](https://www.mathworks.com/help/matlab/date-and-time-operations.html))          
 
 Arrays ([source](https://www.mathworks.com/help/matlab/categorical-arrays.html))            
@@ -45,9 +56,8 @@ Structures ([source](https://www.mathworks.com/help/matlab/structures.html))
 # Supported Paradigms
  
 # Under-the-hood
-released in 1984.       
-pros -> good for engineers & scientists, good for models and graphs, analysis of data.   
-cons -> expensive, not open source, takes up a lot of space, Specific IDE.     
+* released in 1984.       
+   
 
 # Allie's Pros and Cons
 | Pro's  👍🏻                                                                   	| Con's      👎🏻                                     	|
