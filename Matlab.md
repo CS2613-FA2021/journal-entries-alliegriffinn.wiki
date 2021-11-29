@@ -153,14 +153,18 @@ p %prints all properties of a person object
 p.age = 100; %sets a field of an object
 ``` 
  
-# Under-the-hood
-* Matlab was first released in 1984. ([source](https://en.wikipedia.org/wiki/MATLAB))     
-* Interpreted language ([source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html))     
-* Matlab environment features ([source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html#matlab-features))   
-* Bullet 4.      
-* Bullet 5.   
-         
-   
+# Under-the-hood  
+* Matlab is an interpreted language. This means that matlab's implementation executes instructions directly and freely with no compilation. This is done in one step only. Matlab is compiled at run-time - this is unlike C which is debugged during compilation. This makes writign and running programs simple and easy to do, but the programs are often slower to execute than in a compiled language.  ([source](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) & [source](https://www.geeksforgeeks.org/difference-between-compiled-and-interpreted-language/)) 
+
+* Mathworks has a product called the MATLAB Compiler, that can compile code to be used directly at another time. This allows programmers to make web apps and stand alone applications with matlab! Mathworks has a variety of products in this suite that allow users to choose how they want their application to look and feel. One option is to include Microsoft Excel add-ins. Extensive information and video how to's can be found here: [source](https://www.mathworks.com/products/compiler.html).    
+
+* Matlab has its own development environment with a slew of helpful features.
+> * **Command Window:** Where you can type lines of code that you want to execute immediately. This is particularly helpful when you are using matlab like a calculator and do not need to reuse code.        
+> * **Address Bar:** The address bar is that the top of the development environment and it tells you your current working path. It is interactive, so you can click a folder to move backwards and change your working directory. This is very helpful to keep track of where you are working.    
+> * **File Tree:** To the left of the development environment, there is a full display of all files in your working directory. .m files are highlighted and can be clicked to open. You can also use the file tree to navigate through folders to your source code. The file tree is compatible with git - and will show the status of your files if set up properly. 
+> * **Script Editor:** This is the "star" of the environment. It is where .m files will open and where you can edit your scripts. You can have multiple files open at once - they will be kept in a tab structure. 
+> * **Workspace Window:** This is where all globally defined variables and their values are held. This is particularly helpful when debugging programs.       
+
 
 # Allie's Pros and Cons
 | Pro's  👍🏻                                                                   	| Con's      👎🏻                                     	|
