@@ -97,6 +97,23 @@ hold off %output of plot below
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Matlab has a large variety of data types and structures with great built-in functionality. Below are some data structures that I think are particularly helpful for novice programmers. 
 
 
+**Matrices and Arrays** ([source](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html))        
+>Matlab is made to operate to operate on arrays and matrices. No matter what kind of data you are storing, matlab always uses multi dimensional arrays. Arrays are defined with square brackets and semicolons for separating rows of the matrix. Pretty much any operator can be used on a matrix as a whole but special functions for matrices do exist.  Examples are `zeros()`, and the transpose operator `'`.      
+```Matlab
+array1Dim = [1 2 3 4]; %1X4 matrix
+array2Dim = [1 2 3;4 5 6; 7 8 9]; %3X3 matrix
+
+updatedArray = array1Dim + 10; 
+disp(updatedArray) 
+%{
+10 12 13 14
+%}
+
+array1Dim' %prints array1Dim as a column vector
+n = zeros(1, 5) %prints -> 0 0 0 0 0
+```
+
+
 **Numeric Types** ([source](https://www.mathworks.com/help/matlab/numeric-types.html))  
 > Matlab has numeric types for signed and unsigned integers and floating point numbers. The default numeric type in matlab is double precision floating point - but you can specific to save numbers in a different format. Single precision floating point and integers take up less space then the default double precision.   
 
