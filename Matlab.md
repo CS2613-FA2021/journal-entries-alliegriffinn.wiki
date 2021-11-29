@@ -6,16 +6,98 @@
 
 # Syntax & Semantics
 
-scripts vs functions -> https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html.     
-comments -> %. or %{ %} 
-semicolons suppress output     
-Plotting -> plot(), legend(), xlabel, ylabel, ect
+**Comments**
+>Single line comments in matlab start with a `%` block comments follow the form `%{ Comment Here %}`. Comments should be included in a script to increase readability and reuse-ability.     
+
+**Semi-Colons** 
+>In matlab semi-colons are used to supress output from lines of code. They are optional, but should be included where possible to make the output of the script understandable. This feature is great for debugging - as you can trace variables and their values.     
+```Matlab
+y = 3 + 4
+%{
+OUTPUT:
+y = 
+   7
+%}
+
+y = 3 + 4; %semi-colon included and therefore no output from the line when executed 
+```  
+
+**Scripts** ([source](https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html))    
+> Scripts are the simplest form of reusable code. They are a a series of lines that accomplish some task. Script files are saved with the extension `.m` and can be called from the command line by just typing the program name.    
+```Matlab
+%contents of script 'div.m'
+x = 4; 
+y = 8; 
+answer = x/y %when run - will print out this answer
+
+%on command line type `div` to run this program
+```
+
+**Functions** ([source](https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html))   
+> To make a script more functional and reusable you can change it into a function, that accepts inputs and returns an expected output. In matlab, functions start with the keyword `function` and end with the keyword `end`. A function should be saved in file that is named `fucntionName.m` and can then be used in a calling script by calling `ans = fucntionName(inputs)`. Below is a toy example to illustrate how a function can be used and reused. 
+```Matlab
+%div.m function file 
+function answer = div(x,y)
+answer = x/y;
+end 
+
+%in calling program
+answer = div(20, 20); %answer should return 1
+answer2 = div(20, 10); 
+``` 
+**Loops**
+>**for** - Matlab has for loops that can be sued similarly to how they are used in other languages. You can either loop for a vector of values or from some starting value to a finite finishing value (inclusive). 
+```Matlab
+for val = 0:1:10
+   disp(val) %prints 0 1 2 3 4 5 6 7 8 9 10 
+end
+```    
+
+>**while** - A loop that repeats until some condition is met - very similarly to any other language. 
+```Matlab
+n = 0; 
+top = 5; 
+runningTotal = 0;
+while(n!= (top+1))
+  runningTotal = runningTotal + n;
+  n = n + 1; 
+end
+disp('Sum: ' + runningTotal)
+``` 
+
+**Display**
+>To display anything in matlab use the keyword `disp()`. Be careful not to suppress the output of a `disp()` with a semi-colon. 
+```Matlab
+disp("Hello")
+%outputs Hello to the command window
+``` 
+
+**Plotting** ([source](https://www.mathworks.com/help/matlab/ref/plot.html) & [source](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html))   
+> Matlab is a very powerful tool that can produce a variety of plots with a large selection of add-ons. Examples of plots in matlab include `scatter`, `bar`, `plot`, `histogram` among many. You can change all line widths and all point sizes shapes and colours. You can also choose to include a `legend`, `ylabel`, `xlabel` and `title`. To plot multiple sets of data on the same graph you can use `hold on` after the original graph and then `hold off` after you have plotted all data. Below is an example of a plot from [mathworks](https://www.mathworks.com/help/matlab/creating_plots/combine-multiple-plots.html) that shows some important functionality. 
+```Matlab
+%example from mathworks.com
+x = linspace(0,10,50);
+y1 = sin(x);
+plot(x,y1)
+title('Combine Plots')
+
+hold on
+
+y2 = sin(x/2);
+plot(x,y2)
+
+y3 = 2*sin(x);
+scatter(x,y3) 
+
+hold off %output of plot below
+```
+![Plot of sin functions from mathworks.com](https://www.mathworks.com/help/examples/graphics/win64/CombinePlotsTiledLayoutExample_01.png)
 
 # Data Structures and Libraries
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Matlab has a large variety of data types and structures with great built-in functionality. Below are some data structures that I think are particularly helpful for novice programmers. 
 
 
-Numeric Types ([source](https://www.mathworks.com/help/matlab/numeric-types.html))  
+**Numeric Types** ([source](https://www.mathworks.com/help/matlab/numeric-types.html))  
 > Matlab has numeric types for signed and unsigned integers and floating point numbers. The default numeric type in matlab is double precision floating point - but you can specific to save numbers in a different format. Single precision floating point and integers take up less space then the default double precision.   
 
   
@@ -36,7 +118,7 @@ xInt = int16(x); %This rounds x to the nearest integer, giving xInt = 66.
 xIntFix = int16(fix(x)); % xIntFix = 65
 ```    
 
-Characters and Strings ([source](https://www.mathworks.com/help/matlab/characters-and-strings.html))       
+**Characters and Strings** ([source](https://www.mathworks.com/help/matlab/characters-and-strings.html))       
 >Matlab has the ability to store text as either a character vector (single quotes) or string array (double quotes). String arrays have a large variety of built in functionality that allows you to create, concatenate, replace, pattern match, compare and split strings. To highlight a few important functionalities I have included a demo of the functions `join`, `contains`, `strcmp` and `split`. 
 ```Matlab
 str1 = "Allie Griffin"; %this is a string
@@ -51,7 +133,7 @@ ans = strcmp(str1, fullName); %returns logical array [1]
 path = "/desktop/CS2613/As4";
 folders = split(path, "/"); %will return an array containing each folder as an element
 ```
-Datetime ([source](https://www.mathworks.com/help/matlab/date-and-time-operations.html))     
+**Datetime** ([source](https://www.mathworks.com/help/matlab/date-and-time-operations.html))     
 >Matlab supports datetime data types that represent a point in time. You can specify "now" by using the `datetime` function. There is a large list of possible inputs for for the datetime function that allow you to specify a variety of things (as seen below). Matlab has lots of built-in functionality for datetime data types including splitting datetime data types (by date or time) and converting to other data types. Below is a small look into datetime functionality. There is much more information [here](https://www.mathworks.com/help/matlab/date-and-time-operations.html).  
 ```Matlab
 t = datetime('yesterday','TimeZone','local','Format','d-MMM-y HH:mm:ss Z'); %t = 1-Sep-2021 10:20:52 -0400
@@ -61,7 +143,7 @@ yearData = year(t); %gets only the year from datetime data, similar functionalit
 stringDate = string(t1); %returns string type
 ```    
 
-Structures ([source](https://www.mathworks.com/help/matlab/structures.html))  
+**Structures** ([source](https://www.mathworks.com/help/matlab/structures.html))  
 >Like in other programming languages we have seen (Racket in this course and C in other courses) matlab allows for programmer defined structures. Structures are easy to define in matlab using either the keyword `struct` or dot notation. There is some built in functionality to manipulate structures like `getfield`, `setfield` and `isstruct`. Below is some sample functionality of structures. These are great tools to use for abstracting your code and reducing cognitive load. 
 ```Matlab
 person.firstname = "Allie"; %one definition of a structure
@@ -74,7 +156,7 @@ person1.age = 33; %now person has a new value for its age field
 isstruct(person) %prints 1 (true)
 ```  
 
-Tables ([source](https://www.mathworks.com/help/matlab/tables.html))   
+**Tables** ([source](https://www.mathworks.com/help/matlab/tables.html))   
 >Tables in matlab hold column-oriented data. You can use the `table` keyword to combine arrays and you can access table data similarly to how you access structures - with `table.columnName` syntax. Below is an example taken directly from [mathworks](https://www.mathworks.com/help/matlab/ref/table.html) that illustrates the benefits of tables in matlab. 
 ```Matlab
 LastName = {'Sanchez';'Johnson';'Li';'Diaz';'Brown'};
@@ -99,7 +181,7 @@ T=5×6 table
 
 meanAge = mean(T.age); %returns the mean age from the age column
 ```
-Libraries ([source](https://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html) & [source](https://www.mathworks.com/help/simulink/libraries.html#:~:text=A%20block%20library%20is%20a,from%20the%20Simulink%20Library%20Browser.))  
+**Libraries** ([source](https://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html) & [source](https://www.mathworks.com/help/simulink/libraries.html#:~:text=A%20block%20library%20is%20a,from%20the%20Simulink%20Library%20Browser.))  
 >When installing matlab, you hav the choice to install a variety of libraries (packages) that all contain different functions, variables, and classes. This is probably the easiest way to get all functionality into your development environment - but matlab also supports `import` statements. Import statements follow the syntax - `import PackageName.ClassName`.   
 >Interestingly, matlab allows programmers to import libraries from other languages and use their functionality in programs. For example, a matlab user could choose to import the Java Currency class. 
 ```Matlab
@@ -111,7 +193,7 @@ methods Currency %will list all available methods in the currency class
 # Supported Paradigms
 Matlab is a multi-paradigm language that supports the following 4 paradigms:     
 
-Functional ([source](https://www.mathworks.com/matlabcentral/fileexchange/39735-functional-programming-constructs?s_tid=srchtitle))    
+**Functional** ([source](https://www.mathworks.com/matlabcentral/fileexchange/39735-functional-programming-constructs?s_tid=srchtitle))    
 > Matlab allows for functional programming by facilitating function files and anonymous functions. This functions are self contained and can accept input variables to produce an output. Below is an example of an anonymous function. 
 ```Matlab  
 min_and_mean = @(x) [min(x), mean(x)];
@@ -121,16 +203,16 @@ ans =
 1 3.2
 %}   
 ```  
-Imperative ([source](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html))
+**Imperative** ([source](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html))
 >Imperative programming is a paradigm that uses statements to change a programs state. **A subset of this is procedural programming** - as seen below. See the short example below to illustrate imperative programming in matlab. 
 ```Matlab
 y = sin(x)/x; %defines a procedure for computing y given x
 ```  
 
-Procedural ([source](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html))
+**Procedural** ([source](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html))
 >As in any language that supports procedural programming, matlab supports representing data as individual variables or fields in a structure and then calling a series of functions passing in the data, until you eventually achieve the desired state. In the source linked above, mathworks proposes using OOP in matlab (described below) instead of procedural programming. They state that OOP reduces redundancy and better manages internal state of the data. _Procedural programming still has a place in smaller less complex programs - but every programmer should consider OOP for their complex projects_.          
 
-Object-Oriented ([source](https://www.mathworks.com/products/matlab/object-oriented-programming.html) & [source](https://www.mathworks.com/company/newsletters/articles/introduction-to-object-oriented-programming-in-matlab.html))   
+**Object-Oriented** ([source](https://www.mathworks.com/products/matlab/object-oriented-programming.html) & [source](https://www.mathworks.com/company/newsletters/articles/introduction-to-object-oriented-programming-in-matlab.html))   
 >Matlab allows you to define classes (that work as objects) _very similarly to the way it allows you to define structs_. The classes are a combination of variables and functions defined in a their own file that can imported and reused in different scripts. Similarly to Java, matlab allows you alter the permissions to certain data with keywords like `private`, `protected` and `public`. Below is a simple example of a class file that could be used to implement OOP with matlab.   
 ```Matlab
 %in person.m file
@@ -169,8 +251,8 @@ p.age = 100; %sets a field of an object
 # Allie's Pros and Cons
 | Pro's  👍🏻                                                                   	| Con's      👎🏻                                     	|
 |------------------------------------------------------------------------------	|------------------------------------------------	|
-| Great interactive documentation                                             	| Proprietary                            	|
-| Easy for people with little understanding of programming concepts<br>to use  	| Expensive/Not accessible 	|
+| Great interactive documentation                                             	| Proprietary - You cannot examine the source code                           	|
+| Easy for people with little understanding of programming concepts<br>to use  	| Matlab is Expensive and therefore not accessible 	|
 | Extensive built-in functionality for mathematical and economic concepts          |                                                	|
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Matlab is very easy to use. Its functional nature allows people with little understanding of programming concepts complete complicated mathematical tasks easily. For example - graphing equations or interpolating data is very easy with built in matlab functions. It can be hard to know what built in functionality to use - but matlab has very simple documentation that is easy to navigate and understand. I personally do not enjoy programming in matlab as much as I do in other languages (like Python, Javascript or C). I think this is because we use less abstraction in matlab and instead do "hands-on" calculations or graphing. The biggest downfall of matlab is its cost. Matlab is not open source and very expensive to purchase. This is not convenient and could be a hurdle for programmers.  
