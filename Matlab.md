@@ -199,7 +199,7 @@ T=5×6 table
 meanAge = mean(T.age); %returns the mean age from the age column
 ```
 **Libraries** ([source](https://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html) & [source](https://www.mathworks.com/help/simulink/libraries.html#:~:text=A%20block%20library%20is%20a,from%20the%20Simulink%20Library%20Browser.))  
->When installing matlab, you hav the choice to install a variety of libraries (packages) that all contain different functions, variables, and classes. This is probably the easiest way to get all functionality into your development environment - but matlab also supports `import` statements. Import statements follow the syntax - `import PackageName.ClassName`.   
+>When installing matlab, you have the choice to install a variety of libraries (packages) that all contain different functions, variables, and classes. This is probably the easiest way to get all functionality into your development environment - but matlab also supports `import` statements. Import statements follow the syntax - `import PackageName.ClassName`.   
 >Interestingly, matlab allows programmers to import libraries from other languages and use their functionality in programs. For example, a matlab user could choose to import the Java Currency class. 
 ```Matlab
 import java.util.Currency % can now use currency methods and constants in your script
