@@ -111,7 +111,7 @@ s1 = single(25.25); this creates a single precision floating point number
 s2 = single(x); %converts x (double) to a single precision number
 ```
 >**Integers** 
->>Matlab has 4 types of integers. Singed and unsigned 8 bit, 32 bit, and 64 bit. To store a number as an integer you must use one of EIGHT conversion functions. Each function starts with `int` or `uint` for unsigned - followed by the number of bits - Example: `int16`. Because converting from double to int involves rounding, matlab lets the user specify how they would like their double rounded with `ceiling`, `floor`, `round` and `fix`. Like for doubles there are specified max integer and min integer `intmax` and `intmin`.
+>>Matlab has 4 types of integers. Singed and unsigned 8 bit, 16 bit, 32 bit, and 64 bit. To store a number as an integer you must use one of EIGHT conversion functions. Each function starts with `int` or `uint` for unsigned - followed by the number of bits - Example: `int16`. Because converting from double to int involves rounding, matlab lets the user specify how they would like their double rounded with `ceiling`, `floor`, `round` and `fix`. Like for doubles there are specified max integer and min integer `intmax` and `intmin`.
 ```Matlab
 x = 65.99; 
 xInt = int16(x); %This rounds x to the nearest integer, giving xInt = 66. 
