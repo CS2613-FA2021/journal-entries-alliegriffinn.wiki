@@ -101,7 +101,7 @@ hold off %output of plot below
 >Matlab is made to operate to operate on arrays and matrices. No matter what kind of data you are storing, matlab always uses multi dimensional arrays. Arrays are defined with square brackets and semicolons for separating rows of the matrix. Pretty much any operator can be used on a matrix as a whole but special functions for matrices do exist.  Examples are `zeros()`, and the transpose operator `'`.      
 ```Matlab
 array1Dim = [1 2 3 4]; %1X4 matrix
-array2Dim = [1 2 3;4 5 6; 7 8 9]; %3X3 matrix
+array2Dim = [1 2 3; 4 5 6; 7 8 9]; %3X3 matrix
 
 updatedArray = array1Dim + 10; 
 disp(updatedArray) 
